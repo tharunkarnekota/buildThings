@@ -1,0 +1,170 @@
+
+Student uses pedal power to create novel machine | ScienceDaily
+Skip to main content
+Your source for the latest research news
+Follow:
+Facebook
+X/Twitter
+Subscribe:
+RSS Feeds
+Newsletter
+New!
+Sign up for our free
+email newsletter
+.
+Science News
+from research organizations
+Student uses pedal power to create novel machine
+Date:
+June 1, 2010
+Source:
+University of Sheffield
+Summary:
+An innovative bicycle-powered water pump, created by a student in the UK, has proved a huge success and is now in regular production in Guatemala, transforming the lives of rural residents.
+Share:
+Facebook
+Twitter
+Pinterest
+LinkedIN
+Email
+FULL STORY
+An innovative bicycle-powered water pump, created by a student at the University of Sheffield, has proved a huge success and is now in regular production in Guatemala, transforming the lives of rural residents.
+Jon Leary, 24, a MEng student in the University´s Department of Mechanical Engineering, took his bicycle machine design from a Steel City drawing board to the heart of Guatemala as part of his dissertation, which required him to `make something useful out of rubbish.´
+During his four month stint in Guatemala, Jon spent time improving the design for his bicibomba movil -- a mobile bicycle-powered water pump to be used for irrigation and general water distribution -- by working with the Guatemalan NGO Maya Pedal, who design and build a variety of weird and wonderful bicycle machines using abandoned bikes sent over from the US and Canada. Maya Pedal´s aim is to produce machines which can improve the daily lives of locals, without them having to resort to expensive electrical or environmentally damaging fossil fuelled machines. Their machines, which are human-powered sustainable energy sources, range from the bicilavadora (bicycle washing machine) to the bicimolino (corn grinder).
+Jon created the machine using a normal bike, which is plugged into a frame with an old electrical pump converted to a friction drive attached to the back wheel. The back tyre of the bike makes direct contact with the former armature of the motor, which is covered with rubber from an old tyre to give better grip. The machine was tested to a range of heights and on flat ground the pump can achieve a 40 litres per minute flow rate -- equal to about three normal showers. At 26 meters, a flow rate of 5 liters per minute can be achieved.
+The bike frame can be built quickly and easily using only basic workshop tools and materials, including a few lengths of angle iron, some flat lengths of metal, bicycle seat posts and seat tubes, and a scrapped standard electric centrifugal water pump.
+Prior to Jon´s design, Maya Pedal had already produced a popular machine capable of drawing water from up to 30m below the surface, however many farmers lived on steep inclines and wanted to distribute the water once it had been extracted from the well. As a result, unlike Maya Pedal´s other static designs, Jon´s bike is completely mobile -- when a person is done pumping, they can simply flip the frame upside down and it will sit on top of the back wheel like a pannier rack. This mobility enables users to pump from the bottom of the hill to a mid-way tank until full, and then continue pumping from the mid-way tank to the top of the hill. The number of mid-way tanks can be increased indefinitely, effectively making the pumping distance unlimited.
+The machine is now in regular production in Guatemala and at least six more models have been made since Jon´s departure from the country last summer. Jon has since produced an open source construction manual for the machine, which is freely available on Maya Pedal´s web site. The manual was recently sent to Malawi by students from the University of Strathclyde involved in a rural irrigation project aiming to address some of the agricultural problems that the developing nation is facing.
+In two months time, Jon will return to Guatemala with a team of three more of the University´s recent graduates from the Department of Mechanical Engineering to design, build and test a wind turbine. The turbine will be designed specifically for Maya Pedal and as a result will be constructed from disused bicycle parts and other scrap materials.
+Jon said: "When I was asked to design a novel product from waste material for my Master's thesis, I never would have expected that I'd end up welding together bicycle machines in the highlands of Guatemala! Working at Maya Pedal was like being on Scrapheap Challenge -- there is a storeroom full of stripped down bicycle parts, a workshop full of tools and the only limit is your own imagination. There was never a dull day, the volunteers came from all around the world to be there and everyone in the local town was so friendly -- it´s certainly an experience I´ll never forget."
+Dr Steve Bradbury from the Department of Mechanical Engineering at the University of Sheffield, said: "It is gratifying to see that the design expertise that we foster in our students can be utilised in worthy projects such as this. It is a result where everybody wins; Jon, the University and most importantly, the people of Guatamala."
+RELATED TOPICS
+Matter & Energy
+Engineering and Construction
+Electricity
+Civil Engineering
+Earth & Climate
+Energy and the Environment
+Sustainability
+Renewable Energy
+Science & Society
+Energy Issues
+Urbanization
+Education and Employment
+RELATED TERMS
+Water scarcity
+Solar power
+Energy development
+Plankton
+Antarctica
+Water resources
+Water rocket
+List of phases of matter
+Story Source:
+Materials
+provided by
+University of Sheffield
+.
+Note: Content may be edited for style and length.
+Cite This Page
+:
+MLA
+APA
+Chicago
+University of Sheffield. "Student uses pedal power to create novel machine." ScienceDaily. ScienceDaily, 1 June 2010. <www.sciencedaily.com
+/
+releases
+/
+2010
+/
+05
+/
+100528101548.htm>.
+University of Sheffield. (2010, June 1). Student uses pedal power to create novel machine.
+ScienceDaily
+. Retrieved December 23, 2026 from www.sciencedaily.com
+/
+releases
+/
+2010
+/
+05
+/
+100528101548.htm
+University of Sheffield. "Student uses pedal power to create novel machine." ScienceDaily. www.sciencedaily.com
+/
+releases
+/
+2010
+/
+05
+/
+100528101548.htm (accessed December 23, 2026).
+Explore More
+from ScienceDaily
+RELATED STORIES
+Where Wild Buffalo Roam Free — and Collide With City Life in Hong Kong
+July 7, 2025 
+Feral water buffalo now roam Hong Kong s South Lantau marshes, and a 657-person survey shows they ignite nostalgia, wonder, and worry in equal measure. Many residents embrace them as living links to ...
+New Study Explores How Universities Can Improve Student Well-Being
+Oct. 2, 2024 
+Despite growing evidence of the importance of student well-being and an abundance of best practices, most institutions have yet to prioritize it as much as they do enrollment, graduation and grades. ...
+Development of a Model Capable of Predicting the Cycle Lives of High-Energy-Density Lithium-Metal Batteries
+Aug. 19, 2024 
+Scientists have developed a model capable of predicting the cycle lives of high-energy-density lithium-metal batteries by applying machine learning methods to battery performance data. The model ...
+Meth Use Drives Overdose Epidemic in Rural U.S. Communities, Study Finds
+Aug. 15, 2022 
+Methamphetamine remains a stubbornly prevalent illicit substance in large swaths of rural America, according to a new study. The findings show that methamphetamine remains a common drug, and is ...
+Urbanization Linked to Poor Ecological Knowledge, Less Environmental Action
+May 4, 2022 
+A new study highlights a sharp contrast between urban and suburban ways of thinking about coastal ecosystems. The authors of the study used statistical and cognitive science techniques to analyze ...
+Understanding the Use of Bicycle Sharing Systems With Statistics
+Apr. 4, 2022 
+Though bicycle sharing systems (BSSs) are popular in many big cities, it is necessary to actively rebalance the number of bicycles across the various ports with optimization algorithms. In a recent ...
+TRENDING AT
+SCITECHDAILY.com
+A 20-Year Scientific Assumption Falls as MIT Unlocks New Crystal Structures
+Dinosaur’s 519-Foot Trail Reveals Secrets Hidden for 110 Million Years
+Forever Chemicals May Affect Liver Cancer Risk Differently in Men and Women
+Depression May Make the Brain Age Faster, Scientists Find
+Print
+Email
+Share
+Breaking
+this hour
+NASA’s Moon Rocks Reveal a Chemical Mystery
+Black Holes May Be Hurtling Through Galaxies
+Ancient Sunken Forests Are Teeming With Life
+Scientists Build a Bacteria-Powered Computer
+One Protein Helps Fight Alzheimer’s
+This Tiny Worm Erases Most of Its DNA
+Webb’s Mysterious Red Dots Reimagined
+Antarctica’s Ozone Hole Nears Record Size
+New Superfood Could Help Save Honeybees
+The Future of Glow-in-the-Dark Technology
+Trending Topics
+this week
+PLANTS & ANIMALS
+New Species
+Evolutionary Biology
+Food
+EARTH & CLIMATE
+Ecology
+Climate
+Global Warming
+FOSSILS & RUINS
+Early Humans
+Human Evolution
+Strange & Offbeat
+PLANTS & ANIMALS
+A Bizarre Contagious Cancer Is Spreading from Fish to Fish
+Stanford Scientists Discover a Surprising Seafood That May Reverse Signs of Aging
+This Bacteria-Powered Computer Gets More Powerful as It Grows
+EARTH & CLIMATE
+A Single Volcanic Eruption Could Plunge Earth Into Centuries of Cold
+How Prehistoric Poop May Have Changed Life on Earth Forever
+Deep Beneath Australia, Hidden Caves Could Unlock the Secrets of Alien Worlds
+FOSSILS & RUINS
+Ancient Romans May Have Loved This Mysterious Plant Into Extinction
+Ancient “penis Worms” Hold Genetic Secrets from the Dawn of Animal Life
+146,000-Year-Old Discovery Reveals the Hidden Genius of Ancient Humans

@@ -1,0 +1,100 @@
+SOURCE: https://www.scientificamerican.com/blog/anecdotes-from-the-archive/hold-the-elevator-how-otis-s-early-systems-worked/
+Hold the Elevator: How Otis's Early Systems Worked | Scientific American
+Skip to main content Scientific American
+December Issue
+Newsletters
+Podcasts
+Explore Biology
+Chemistry
+Environment
+Health
+Math
+Mind & Brain
+Technology
+Social Sciences
+Space & Physics
+Latest News
+Issue Archive
+Discussions
+Special Reports
+Videos
+Books
+Travel
+Subscribe Sign In
+December Issue
+Newsletters
+Podcasts
+Explore Biology
+Chemistry
+Environment
+Health
+Math
+Mind & Brain
+Technology
+Social Sciences
+Space & Physics
+Latest News
+Issue Archive
+Discussions
+Special Reports
+Videos
+Books
+Travel
+April 12, 2013
+Add Us On Google Add SciAm
+Hold the Elevator: How Otis's Early Systems Worked
+2013 marks 160 years since Elisha Graves Otis sold his first elevator, designed specifically for safety. Sales languished, though, until he attended the 1854 world's fair in New York City and, at the Crystal Palace, demonstrated the innovation that made elevators stop, instead of falling, if their cables snapped.
+By Ricki Rusting
+Join Our Community of Science Lovers!
+Sign Up for Our Free Daily Newsletter Enter your email
+I agree my information will be processed in accordance with the Scientific American Inc. Privacy Policy . We leverage third party services to both verify and deliver email. By providing your email address, you also consent to having the email address shared with third parties for those purposes.
+Sign Up
+This article was published in Scientific American’s former blog network and reflects the views of the author, not necessarily those of Scientific American
+2013 marks 160 years since Elisha Graves Otis sold his first elevator, designed specifically for safety. Sales languished, though, until he attended the 1854 world’s fair in New York City and, at the Crystal Palace , demonstrated the innovation that made elevators stop, instead of falling, if their cables snapped.
+Scientific American, of course, had an early interest in Otis and on November 25, 1854, published a detailed explanation of how his elevator guarded against free falls, complete with the diagram at the right. (For clarity, we have improved the legibility of the lettering.)
+On supporting science journalism
+If you're enjoying this article, consider supporting our award-winning journalism by subscribing . By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today.
+The article notes that when power is applied to the lifting rope ( K ), the rope pulls on a vertical rod ( I ), which in turn pulls on right-angled levers ( H ), thereby pulling two pawls ( G ) away from the racks ( B ) secured to the inner sides of the vertical posts ( A ). This system prevents the pawls from “bearing against the racks” during the upward movement of the frame ( F ) and platform ( E ), “and much friction is obviated thereby.” When the pull on the rope stops, the pawls automatically catch into the racks again. By design, the pawls are also kept free from the racks during the elevator’s normal downward passage.
+“If the rope should break, or be loosened from the driving shaft, or disconnected from the motive power accidentally,” the story reports, “the platform will be sustained, and no injury or accident can possibly occur, as the [platform] is prevented from falling.”
+Otis died in 1861, but his sons carried on his business. In 1886 we gave readers an update on the company’s technology and featured four gorgeous engravings. The captions here are excerpted from the originals.
+Figure 1 shows the Otis passenger car with safety frame. The framework is constructed entirely of wrought iron; the lifting cables pass through it and are connected independently to the gravity wedge safety apparatus under the car, as shown. The value of the car shown is one thousand dollars.
+Figure 2: Recently, Messrs. Otis have added the rubber buffer attachment, which is designed to relieve the car from shock or jar when starting or stopping, and to insure smoothness of motion in running at high speed. Several sizes of these engines are made.
+Figure 3: The demand for a hydraulic hoist, in connection with steel manufacture, has induced Messrs. Otis to bring out their standard hydraulic freight elevator. This form of machine is intended for any duty, and to be operated under water pressure of from thirty to five hundred pounds. Two or more lifting cables are employed.
+Figure 4: The Otis hydraulic machine, with direct pumping system, adapted to passenger and freight service, is specially designed for any building where it is not desirable to place a tank on the roof or the attic. Its operation is to pump under pressure directly on the piston. The water from the cylinder is discharged into the tank, and is used over again.
+Credit: Scientific American (all images)
+Ricki Rusting is managing editor of Scientific American .
+More by Ricki Rusting
+Subscribe to Support Independent Journalism
+Great science journalism requires human expertise, time, effort and creativity. And it costs money. That’s why I and the journalists here at Scientific American hope you’ll join our community.
+When you subscribe, you are supporting staff and freelance journalists who are passionate about telling science stories that are true, important and compelling. Our editors and reporters are often experts in their fields, which means they understand the nuances of big discoveries and can untangle the breakthroughs from the hype. With a subscription, you are also supporting rigorous fact-checking to ensure the words we publish are precise and accurate. And you’re supporting original illustrations, graphics and photos that bring you closer to an advanced laboratory, an ice sheet in Antarctica or a space mission in orbit. You’re helping us craft other types of high-quality journalism as well: Our newsletters are carefully written, edited and curated by staffers you have or will come to know and love. Our Science Quickly podcast is based on original reporting, collaboration with editors and scientists and exacting production.
+Subscriptions keep this engine running so we can continue to deliver thoughtful, rigorous and independent science journalism to you. In an era of viral misinformation, this work is crucial. If you value what we do, I hope you’ll consider joining us as a subscriber
+Thank you,
+Jeanna Bryner, Editor in Chief, Scientific American
+Subscribe
+Subscribe to Scientific American to learn and share the most exciting discoveries, innovations and ideas shaping our world today.
+Subscription Plans Give a Gift Subscription
+Explore SciAm
+Latest Issue
+News
+Opinion
+Newsletters
+Podcasts
+Travel
+Company
+About
+Press Room
+FAQs
+Contact Us
+Standards & Ethics
+International Editions
+Advertise
+More
+Accessibility
+Terms of Use
+Privacy Policy
+US State Privacy Rights
+Use of cookies/Do not sell my data
+Return & Refund Policy
+Scientific American is affiliated with LabX Media Group, which owns or has commercial relations with other B2B and B2C brands (many of them can be found at www.labxmediagroup.com ). Scientific American maintains a strict policy of editorial independence in reporting developments in science to our readers.
+© 2026 SCIENTIFIC AMERICAN INC.
+ALL RIGHTS RESERVED.

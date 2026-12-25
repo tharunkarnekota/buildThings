@@ -1,0 +1,10 @@
+<!DOCTYPE html><meta charset=utf-8><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as THREE from 'three'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'; import { loadPeople, actor } from '/lib3d/people.js';
+const L = await (await fetch('/_work/list.json')).json(); await loadPeople(L, ['m_idle_neutral_01']); await new Promise((r) => setTimeout(r, 2500));
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.toneMapping = THREE.NeutralToneMapping; r.shadowMap.enabled = true; r.setSize(230, 330, false);
+const S = new THREE.Scene(); S.background = new THREE.Color(0xcfd6dc); S.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.04).texture; S.environmentIntensity = 0.6; const k = new THREE.DirectionalLight(0xfff1dd, 2.2); k.position.set(2, 4, 4); S.add(k);
+window.jobs = () => ['men.jpg']; window.shoot = () => { const c = document.createElement('canvas'), n = 6; c.width = 230 * n; c.height = 660 * Math.ceil(L.length / n); const g = c.getContext('2d'); g.font = '18px Arial';
+  L.forEach(([d], i) => { const a = actor(d); a.pose([['m_idle_neutral_01', 0]]); S.add(a.group); const x = (i % n) * 230, y = Math.floor(i / n) * 660; a.group.updateMatrixWorld(true); const h = a.bones.Bip01_Head.getWorldPosition(new THREE.Vector3());
+    for (const [e, t, f, dy] of [[[0.25, h.y + 0.08, 1.15], [h.x, h.y + 0.07, h.z], 22, 0], [[0.9, 1.15, 4.2], [0, 0.92, 0], 27, 330]]) { const m = new THREE.PerspectiveCamera(f, 230 / 330, 0.05, 50); m.position.set(...e); m.lookAt(...t); r.render(S, m); g.drawImage(r.domElement, x, y + dy); } g.fillStyle = '#000'; g.fillText(d.replace('Male_Adult_', '#'), x + 6, y + 20); S.remove(a.group); }); return c.toDataURL('image/jpeg', 0.9); };
+window.ready = true;
+</script>

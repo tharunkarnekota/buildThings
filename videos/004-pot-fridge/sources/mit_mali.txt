@@ -1,0 +1,495 @@
+     Evaluation of Low-Cost Evaporative Cooling
+Technologies for Improved Vegetable Storage in Mali
+
+             Eric Verploegen               Ousmane Sanogo                     Takemore Chagomoka
+                   D-Lab               World Vegetable Center                World Vegetable Center
+
+Massachusetts Institute of Technology        Bamako, Mali                          Bamako, Mali
+            Cambridge, USA             osanogo@wacci.edu.gh                 tchagomoka@yahoo.co.uk
+              ericv@mit.edu
+
+    Abstract-- In Mali, a lack of affordable and effective post-            affordable methods for cooling and storage of vegetables and
+harvest vegetable storage solutions often leads to vegetable                leafy greens.
+spoilage, loss of income, reduced access to nutritious foods, and
+significant amounts of time spent traveling to purchase                         Vegetables are living, breathing parts of plants and contain
+vegetables, particularly in rural communities.                              65% to 95% water [2]. Once vegetables are harvested, their
+                                                                            nutrients and water reserves begin to decline, contributing to
+    This research study investigates the potential for non-electric         deterioration and rot. Deterioration of a vegetable starts from
+vegetable cooling and storage devices to address the post-harvest           the moment it is harvested and lasts until it reaches the table of
+storage challenges in rural Mali. The two classes of devices                the consumer. Post-harvest losses ­ including mechanical
+evaluated in this study are commonly known as "Evaporative                  damage and physiological and biological deterioration ­ are
+Cooling Chambers" (ECCs) and "clay pot coolers", which rely                 affected by the handling, transportation, storage, and
+upon the evaporation of water to create a cooling effect. In this           processing of the vegetables [3, 4, and 5]. Storage conditions
+study, we used a combination of electronic sensors and                      throughout the supply chain play an important role in
+structured user interviews to gather information about users'               preventing post-harvest losses for vegetables and leafy greens.
+needs for improved post-harvest vegetable storage, current                  While the optimal storage conditions vary for different
+methods of post-harvest vegetable storage, and the performance              vegetables and food products, many vegetables are best stored
+of the evaporative cooling devices.                                         in a cool and humid environment [6].
+
+    The evaluation of six types of ECCs and clay pot coolers                    While evaporative cooling post-harvest storage
+provided insights into user preferences as well as performance              technologies have the potential to address these challenges,
+related to metrics such as interior temperature and humidity,               there are no systematic studies that look at product
+ease of watering, and protection from animals and insects. The              performance under real world usage conditions along with user
+results of this study indicate that low-cost evaporative cooling            behavior and feedback. This lack of information is a hindrance
+devices such as clay pot coolers and ECCs have the potential to             for increasing the dissemination of evaporative cooling
+benefit both off-grid populations with limited access to electricity        technologies in regions where they may be able to provide
+and on-grid populations with high electricity and/or high                   improved post-harvest vegetable storage.
+equipment costs for refrigerators.
+                                                                                The objective of this research study is to investigate the
+    The reduced post-harvest losses - achieved through the                  potential for non-electric evaporative cooling devices to
+improved storage environment - can lead to impacts including                address post-harvest vegetable storage challenges in rural Mali.
+monetary savings, less time spent traveling to the market, and              These devices rely on the evaporation of water to create a
+increased availability of vegetables for consumption. Based on              cooling effect, and their performance is significantly affected
+this research, the key factors (operating conditions, need, and             by the ambient temperature and humidity of the environment in
+value) that should be assessed to determine the suitability of              which they operate.
+evaporative cooling devices for a specific context were identified
+and discussed.                                                                  The two classes of non-electric cooling and storage
+                                                                            technologies evaluated in this study were:
+    Keywords-- Vegetables; Cooling; Storage
+                                                                                 · Evaporative cooling chambers (ECCs) ­ also known
+                          I. INTRODUCTION                                              as "zero energy cool chambers (ZECCs)"
+
+    Mali's horticulture sector plays a vital role in supporting                  · Clay pot coolers ­ also known as "Zeer pots"
+the country's human nutrition and health, income generation
+for farmers, and poverty alleviation [1]. A lack of affordable                  Both of these technologies are currently being used in Mali,
+and effective post-harvest vegetable storage solutions often                but have not gained widespread adoption, due in part to a lack
+leads to vegetable spoilage, loss of income, reduced access to              of understanding of the contexts when they are suitable.
+nutritious foods, and significant amounts of time spent
+traveling to purchase vegetables, particularly in rural                     A. How Evaporative Cooling Works
+communities. In Mali ­ and many other developing regions ­
+these challenges are found where farming is the predominant                     The ECC and clay pot cooler devices in this study function
+source of income and food for populations who lack access to                on the principle of direct evaporative cooling, where heat is
+
+This research project was made possible through financial support from the
+United States Agency for International Development and Malcom Standburg.
+removed as water evaporates from the surface of the storage                the ECC's floor and allows them to breathe and be exposed to
+device. The evaporative cooling effect causes a decrease in                the cool, humid air inside the device.
+temperature and an increase in the relative humidity1 inside the
+storage device, conditions that increase the shelf life of many            C. Background on Clay Pot Coolers
+vegetables. Water must be added at regular intervals to                        Clay pot coolers have been used for centuries to help
+maintain the cooling effect. The watering frequency required
+can vary from several times a day to only a few times a week,              farmers reduce food spoilage and waste, increase their income,
+depending on the storage device's material and design as well              and limit the health hazards of spoiled foods. Clay pot coolers
+as the weather conditions.                                                 are typically used at the household level due to their simple
+                                                                           construction and relatively small size. The pot-in-pot design,
+Figure 1. Diagram of a clay pot cooler with a pot-in-pot configuration,    commonly known as a "Zeer pot," was popularized in 1995 by
+covered by a wet cloth.2                                                   Mohammed Bah Abba in Nigeria and is composed of two clay
+                                                                           pots with the same shape but different sizes. One pot is placed
+B. Background on Evaporative Cooling Chambers (ECCs)                       inside the other and the space between the two containers is
+    Evaporative cooling chambers (ECCs) can be made from                   filled with sand, which retains the water added. Food is placed
+                                                                           inside the interior pot, and both pots are covered with a lid or a
+locally available materials including bricks, sand, wood, straw,           damp piece of cloth [9 and 10].
+gunny or burlap sack, and twine. Due to their relatively large
+size, ECCs are typically used by larger producers or                           The pot-in-dish design is a variant of the clay pot cooler: a
+community groups with up to 50 members. The World                          clay pot is placed on top of a plastic or metal dish filled with
+Vegetable Center's process for constructing a straw ECC                    sand. Vendors of clay pots and community members in Mali
+begins with the frame of a box made of wooden planks. The                  reported use of the pot-in-dish configuration for vegetable
+bottom is covered with wooden planks, the four sides are then              storage during interviews conducted as part of background
+covered with locally available straw, and a straw mat is used to           research for this research project. Because the pot-in-dish
+cover the top of the structure. Similarly, the sack ECC begins             configuration is used in the study locations, it was included in
+with the frame of a box made of wooden planks. The top,                    the study to determine their performance relative to the more
+bottom, and three of the sides are partially covered with                  widely studied pot-in-pot configuration. To our knowledge,
+wooden planks, leaving one side opened to allow access to the              this is the first systematic study of the pot-in-dish configuration
+interior. The box is then covered with gunny or burlap sacks.              for a clay pot cooler.
+The brick ECC was originally developed in India by Susanta
+K. Roy and D.S. Khuridiya in the early 1980s [7 and 8] to                  Figure 2. Above is an image of the three ECCs and three clay pot cooler
+address fruit and vegetable post-harvest losses, especially in             devices included in this study: A) straw ECC, B) sack ECC, C) brick ECC, D)
+rural areas without electricity. Roy and Khuridiya's ECC                   cylinder pot-in-dish, E) round pot-in-dish, and F) pot-in-pot.
+design is composed of a double brick wall structure, supported
+by a base layer of brick, and covered with a straw mat. The                                         II. METHODOLOGY
+space in between the two brick walls is filled with sand, which                The objective of this study is to evaluate a set of non-
+retains the water that is added. Inside the ECC, food is placed            electric cooling and storage technologies for their suitability to
+in unsealed plastic containers, which keep the vegetables off              improve the post-harvest storage of vegetables in rural Mali, to
+                                                                           answer the question: Does this technology effectively meet the
+1 All references to humidity in this report are referring to the relative  needs of the intended users?
+humidity, not the absolute humidity
+2 Adapted from Peter Rinker, CC BY-SA 3.0,                                     This study used a combination of electronic sensors and
+https://commons.wikimedia.org/w/index.php?curid=33444154, Accessed         structured user interviews (with individuals and groups) to
+January 3, 2018                                                            gather information about users' needs for improved post-
+                                                                           harvest vegetable storage, current methods of post-harvest
+                                                                           vegetable storage, and the performance of the evaporative
+                                                                           cooling devices. The research was conducted over a period of 5
+                                                                           months, during February to July of 2017, in three regions of
+                                                                           Mali: Mopti, Bamako, and Sikasso. The seasonal weather
+                                                                           during this time period ranged from the dry season and rainy
+                                                                           season.
+    The evaporative cooling devices included in this study were                           B. User Interviews
+selected to include a range of designs constructed from locally
+available materials, and a variety of sizes chosen to meet a                                  Structured individual interviews were conducted with
+wide range of user needs. The ECCs included in the study were                             members of the 67 households that received clay pot coolers
+located at horticulture Best Practice Hubs3 in Sikasso and                                and group interviews with 21 members of the six community
+Mopti, as well as research facilities in Bamako. The ECCs at                              groups that had access to ECCs. The interviews were
+the Best Practice Hubs were all installed prior to the beginning                          conducted after the participants had been using the evaporative
+of this research study. The clay pot coolers were distributed to                          cooling devices for a minimum of three months and explored4:
+households in the Mopti region as well as to research facilities
+in Bamako. A list of vegetable cooling and storage devices                                      · Need for cooling and storage technology
+included in the study can be found in Table 1 below.                                            · Existing methods for vegetable cooling and storage
+                                                                                                · Suitability of the cooling and storage technologies
+Table 1: Evaporative cooling and storage devices evaluated in this study. The
+table below indicates the number of each cooling and storage device type and                          being evaluated for various vegetables (fruits and
+where it is located.                                                                                  leaf vegetables)
+                                                                                                · Usage of the evaporative cooling devices provided
+
+                                                                                                                  III. SENSOR RESULTS
+
+                                                                                              The data collected from the sensors were used to determine
+                                                                                          the temperature and relative humidity changes in the interior
+                                                                                          of the ECCs and clay pot coolers as a function of ambient
+                                                                                          temperature and humidity, and the frequency of watering.
+
+a Located at World Vegetable Center horticulture Best Practice Hubs (13 ECCs).            A. Evaporative Cooling Chamber (ECC) Sensor Data
+b Located at World Vegetable Center research facilities (6 ECCs and 9 clay pot coolers).
+c Located at participant households (67 clay pot coolers).                                    The sensors measured the performance of the ECCs over
+                                                                                          the study period during which time the weather conditions
+A. Electronic Sensors                                                                     varied in each region due to seasonal changes. In Bamako and
+    Electronic sensors installed on the ECCs and clay pot                                 Sikasso data collection on the ECCs took place from February
+                                                                                          to July and in Mopti data collection on the ECCs took place
+coolers monitored the following parameters:                                               from April until July. One sensor measuring the exterior
+      · Exterior (ambient) temperature                                                    (ambient) temperature and humidity was affixed to the outside
+      · Exterior (ambient) relative humidity                                              of the control box, which was mounted on the exterior of the
+      · Interior temperature                                                              ECC. A second sensor measuring the interior temperature and
+      · Interior relative humidity                                                        humidity was located inside the ECC. This interior sensor was
+      · Sand moisture (only brick ECCs and clay pot coolers)                              connected to the control box by a 50 cm aluminum rod and
+                                                                                          wiring, which passed through a small hole in the straw, sack, or
+Data for each of the five parameters were recorded every five                             brick wall of the ECCs. In the case of the brick ECC, a
+minutes for the 3 to 5 months of the study period. Technicians                            moisture sensor was placed in the sand layer between the two
+from the World Vegetable Center were trained on the                                       brick walls.
+installation and data retrieval for the electronic sensors
+designed for this study.                                                                      The three types of ECCs (straw, sack, and brick) displayed
+                                                                                          notably different performance, particularly in relation to the
+Figure 3. A) A full sensor unit on top of a brick ECC; B) Interior of sensor              performance immediately after watering. Figures 4 and 5 show
+control box with battery, Secure Digital (SD) card, and circuit board; C)                 the typical daily profile of the sensor data collected.
+Temperature and humidity sensor D) Moisture sensor.
+                                                                                              A decrease in the temperature can be clearly observed
+3 The World Vegetable Center operates Best Practice Hubs in Mali as a                     when water is added to the storage device for all three types of
+platform to bring research findings closer to farmers, help farmers express               ECCs (see Figure 4). The effect is more pronounced for the
+their opinions during validation of technologies, and facilitate dialogue                 straw and sack ECCs than for the brick ECC. For all of the
+between farmers, researchers, extension service providers, vegetable traders,             ECCs, the cooling effect is more pronounced during the
+and inputs suppliers.                                                                     daytime when the temperature is the highest, the relative
+                                                                                          humidity is the lowest, and the watering is occurring. This has
+                                                                                          the effect of decreasing maximum temperature, when the
+                                                                                          vegetables are most susceptible to spoilage. When watered
+                                                                                          three times a day, all of the ECCs maintain an interior
+                                                                                          temperature that is lower than the ambient temperature
+                                                                                          throughout the day. Due to the large thermal mass of the thick
+                                                                                          brick and sand walls, the brick ECC shows the greatest
+                                                                                          stability in temperature, which is favorable for vegetable
+                                                                                          storage.
+
+                                                                                          4 The interview questionnaires used for this study are available at:
+                                                                                          http://d-lab.mit.edu/resources/projects/evaporative-cooling
+    The humidity inside the ECCs is another factor that
+significantly impacts the shelf life of vegetables. When watered
+regularly the relative humidity inside the brick ECC remains
+consistently above 70% throughout the day (see Figure 5). In
+contrast, the relative humidity inside the sack and straw ECCs
+decreases within a few hours, and sharply increases after each
+watering event.
+
+Figure 4. Typical internal daily temperature with watering for all three types of  Figure 6: Typical daily temperature and relative humidity with watering for a
+ECCs, and the ambient temperature measured by the independent sensor               clay pot cooler (pot-in-pot configuration). The vertical blue lines indicate when
+nearby to the ECCs is represented by the black line. A decrease in the             water was added.
+temperature can be observed at the time of watering for each of the ECCs,
+indicated by the vertical blue lines.                                              C. ECC and Clay Pot Cooler Performance as a Function of
+                                                                                       Watering Frequency
+Figure 5. Typical daily relative humidity with watering for all three types of
+ECCs, and the ambient humidity measured from the independent sensor nearby             While a simple storage vessel alone can reduce temperature
+to the ECCs is represented by the black line. An increase in the humidity can      fluctuations, the evaporation of water is required to achieve a
+be observed at the time of watering for each of the ECCs, indicated by the         decrease in the average temperature and maintain a high
+vertical blue lines.                                                               humidity environment. To investigate the impact of watering
+                                                                                   frequency, we looked at time periods when participants did not
+B. Clay Pot Cooler Sensor Data                                                     regularly add water to the devices for several consecutive days.
+    Over the three to five month study period, sensors were
+                                                                                       When watering is stopped the straw and sack ECCs have
+also used to measure the performance of 67 clay pot coolers at                     significant reduction in the cooling effect in the first day, and
+users' households in Mopti and 9 clay pot coolers at research                      the humidity inside the straw and sack ECCs is equilibrated
+facilities in Bamako. Data collection began in March during                        with the ambient humidity within 13 hours and five hours,
+the dry season and continued through the beginning of the                          respectively. In contrast, even after watering has stopped for 15
+rainy season in July. Throughout this time, the ambient                            days the brick ECC is able to maintain an average temperature
+humidity ­ in both Bamako and Mopti ­ steadily increased                           that is at least 2 °C less than the ambient daily average
+allowing for the performance to be measured across a wide                          temperature, and an average daily interior humidity between 75
+ambient humidity range.                                                            and 95%. These results corroborate the observations in Figures
+                                                                                   4 and 5, where a sharp decrease in temperature and increase in
+    The three types of the clay pot cooler cooling and storage                     humidity is observed in the straw and sack ECCs when water is
+devices displayed the same primary trends in performance,                          added in the middle of the day, but the temperature and
+with some differences in relation to the magnitude of the                          humidity begin to equilibrate with the ambient conditions
+average daily temperature decrease. The data in Figure 6 show                      within 1 to 2 hours, indicating that a majority of the water has
+that the average interior temperature of the clay pot cooler is                    evaporated.
+reduced, with the cooling effect being most pronounced during
+the day when the temperature is the highest and the relative                           The brick ECC has a thick (~10 cm) and absorbent layer of
+humidity is the lowest. This has the effect of decreasing                          sand that can retain water, as opposed to the thinner sack and
+maximum temperature, when the vegetables are most                                  straw layers. Because the straw and sack ECCs are not able to
+susceptible to spoilage/damage.                                                    hold as much water as the brick ECC, they need to be watered
+                                                                                   more frequently. This has a significant impact on the amount
+                                                                                   of time and effort that is required upon the part of the user to
+                                                                                   maintain cool and humid environment inside the ECC.
+
+                                                                                       For clay pot coolers, the data shows that even after five
+                                                                                   days without watering there is no impact on the interior
+                                                                                   humidity, which remains above 95% throughout the day. In the
+                                                                                   five days after watering was stopped, the average daily
+                                                                                   temperature decrease followed a downward trend (although not
+                                                                                   monotonic). By the fifth day without watering, each of the clay
+                                                                                   pot coolers still provide a temperature decrease of greater than
+                                                                                   2 °C. Once watering was resumed the temperature decrease
+                                                                                   returned to the magnitude (over 5 °C) prior to period when
+                                                                                   watering did not occur.
+
+                                                                                       Overall, the performance of the brick ECCs and clay pot
+                                                                                   coolers were similar in terms of the temperature decrease
+                                                                                   achieved, temperature and humidity stability, and the ability to
+maintain a high humidity environment with infrequent                            a smaller temperature decrease when the humidity was less
+watering. There was no evidence watering more than once per                     than 40% than when the humidity was between 40% and 70%,
+day had a significant impact on the performance of the brick                    which does not agree with the expectation that the lower
+ECCs and clay pot coolers.                                                      humidity leads to increased evaporation and a greater
+                                                                                temperature decrease. The explanation for this unexpected
+D. ECC and Clay Pot Cooler Performance as a Function of                         result is related to difficulties observed in adding water to the
+    Humidity                                                                    sack surface, which are most pronounced when the ambient
+    The ambient relative humidity has a significant effect on                   humidity is low. The challenges faced by the technicians and
+                                                                                participants resulted in less water being added to the sack when
+the performance of the ECCs and clay pot coolers. At higher                     the ambient humidity was less than 40%, reducing the water
+relative humidity the evaporation rate of water is decreased,                   available for evaporative cooling. However, once the humidity
+which reduces the cooling effect. Figure 7 shows: 1) the                        reaches a certain threshold, the sack fibers become more
+decrease in the maximum daily temperature at the interior of                    absorbent, allowing for complete watering to be achieved with
+the storage device compared to the ambient temperature and 2)                   less effort, resulting in the greater temperature decreases
+the decrease in the average daily temperature at the interior of                observed for the sack ECC in the humidity range of 40% to
+the storage device compared to the ambient temperature, as a                    70% than the humidity range below 40%.
+function of the ambient relative humidity for each of the ECCs
+and clay pot coolers, both of which are important for increasing                    Among the clay pot coolers, the pot-in-pot devices showed
+the shelf life of vegetables.                                                   the greatest decrease in the average daily temperature across all
+                                                                                humidity ranges, ranging from 6.9 °C when the ambient
+Figure 7: The decrease in the maximum daily temperature and the average         humidity is less than 40%, to 1.8 °C when the ambient
+daily temperature for each of the ECCs and clay pot coolers as a function of    humidity is greater than 70%. The pot-in-dish devices showed
+relative humidity, with regular watering. A larger decrease in the average and  a slightly lower decrease in the average daily temperature,
+maximum daily temperatures indicates that the device is more effective at       ranging from 5.1 °C when the ambient humidity is less than
+cooling the vegetables.                                                         40%, to 0.8 °C when the ambient humidity is greater than 70%.
+                                                                                The three types of clay pot coolers showed a similar decrease
+    Among the ECCs, the brick ECC showed the largest                            in the maximum daily temperature ranging from 8.6 °C when
+decrease in the maximum daily temperature, across all relative                  the ambient humidity is less than 40%, to 2.6 °C when the
+humidity ranges; from a decrease of 10.4 °C when the ambient                    ambient humidity is greater than 70%.
+humidity is less than 40%, to 4.2 °C when the ambient
+humidity is greater than 70%. The straw ECC showed the                              It is important to note that participants received only ~ 1
+second largest decrease in the maximum daily temperature,                       hour of training on how to operate the clay pot coolers.
+with a decrease of 6.9 °C and 4.0 °C when the ambient                           Photographs of the clay pot cooler placement within the
+humidity is less than 40% and greater than 70%, respectively.                   household show that many of the clay pot coolers were in sub-
+                                                                                optimal locations, either partially exposed to direct sunlight or
+    The straw and brick ECCs show similar decreases in the                      placed close to a wall or corner where they were not exposed to
+average daily temperature, ranging from 5.8 °C when the                         air flow or wind. Thus, it would be expected that the clay pot
+ambient humidity is less than 40%, to 1.5 °C when the ambient                   coolers should provide an even greater temperature decrease if
+humidity is greater than 70%. This observed decrease in the                     placed in a more optimal position.
+maximum and average daily temperatures across the brick and
+straw ECCs with increasing ambient humidity is due to the                           This data shows that, as expected, the ambient relative
+reduced evaporation of water with higher humidity.                              humidity has a significant effect on the performance of the
+                                                                                ECCs and clay pot coolers devices ­ at higher relative
+    The sack ECC showed the poorest cooling performance,                        humidity the evaporation rate of water is decreased, which
+with temperature decreases ranging from 4.3 °C to 2.9 °C for                    reduces the cooling effect.
+the maximum daily temperature, and 3 °C to 1.8 °C for the
+average daily temperature. Interestingly, the sack ECC showed                                         IV. INTERVIEW RESULTS
+
+                                                                                    Horticulture or other agriculture activities were a source of
+                                                                                income for all of the ECC users and for 76% of the clay pot
+                                                                                coolers users. The vegetables grown by the participants in both
+                                                                                study groups are produced both for personal consumption and
+                                                                                sale. Eggplant, tomatoes, hot pepper, and leafy greens are the
+                                                                                most common vegetables reported to be stored in the ECCs and
+                                                                                clay pot coolers. Some participants also stored beverages such
+                                                                                as juice and drinking water in the ECCs and clay pot coolers.
+                                                                                Most of the participants that received clay pot coolers also
+                                                                                purchase vegetables from the market (87%), which is in
+                                                                                contrast to the less than 20% of the ECC users who purchase
+                                                                                vegetables from the market. These users have an opportunity to
+                                                                                benefit from improved storage on both ends of supply chain, as
+                                                                                both growers and purchasers.
+A. User feedback on ECCs                                                                     avoided by drilling a series of small holes into the plastic dish
+                                                                                             ­ allowing for excess water to drain from the bottom once the
+    In response to a multiple-choice question about their                                    sand is saturated. However, this could reduce the dish's utility
+overall impression of the ECCs, the participants rated the brick                             to function for other tasks such as washing clothes or preparing
+ECC as the highest, followed by the sack ECC, and the straw                                  food. A few participants also reported having difficulty adding
+ECC rated the lowest. Table 2 lists the most common attributes                               water to their clay pot coolers.
+of the ECCs that respondents mentioned in open-ended
+questions about the advantages, disadvantages, convenience,                                  Table 3: Most commonly mentioned advantages and disadvantages of the clay
+and considerations for adoption for each ECC. For respondents                                pot coolersa
+who would consider adopting the straw ECC, the primary
+reason was the availability and affordability of straw. For                                  a The attributes listed were mentioned by respondents in response to open-ended questions
+respondents who would consider adopting the sack ECC and                                     about the advantages and disadvantages of the clay pot coolers. The total number of
+brick ECC, the primary reason was the cooling effectiveness                                  respondents was 67, with 21, 17, and 29 respondents for the cylinder pot-in-dish, round
+and improved shelf life of the vegetables that the participants                              pot-in-dish, and pot-in-pot, respectively.
+observed during the study, compared to their previous storage
+methods. The brick ECC was also rated the highest on the                                         Additionally, 90% of participants reported that they were
+categories of ease of watering and protection from animals and                               no longer using any of their previous storage methods after
+insects. However, the brick ECC was the lowest rated on                                      receiving the clay pot coolers, indicating that the 50 liter
+access and affordability of the materials (bricks) needed for                                capacity of the clay pot coolers used in this study is sufficient
+construction.                                                                                to meet the vegetable storage needs of most households.
+
+Table 2: Most commonly mentioned attributes of ECCs and user perceptionsa                    C. Shelf life
+                                                                                                 Based on the respondent interviews, the shelf life of
+a The attributes listed were mentioned by respondents in response to a series of open-ended
+questions for each type of ECC about the advantages, disadvantages, convenience, and         eggplants and tomatoes are significantly longer in Sikasso than
+considerations for adoption for personal use.                                                Mopti for all vegetables. This difference is likely due to the
+                                                                                             significant variations in weather conditions between the two
+B. User feedback on clay pot coolers                                                         regions, which impacts the storage conditions experienced by
+                                                                                             the vegetables in the ECCs. The average ambient conditions
+    The most common attributes of the clay pot coolers                                       throughout the study 5 month period were more favorable for
+mentioned by respondents in open-ended questions about                                       vegetable storage in Sikasso than in Mopti, as Sikasso is
+advantages and disadvantages are listed in Table 3. Nearly all                               situated in the Sudan-Savanna zone while Mopti is part of the
+of the participants listed increased shelf life (increased                                   hotter sand dryer Sahel-Saharan zone in Mali. Because of the
+freshness and reduced spoilage) of the vegetables as a key                                   favorable ambient conditions for vegetable storage (higher
+advantage of the clay pot coolers. A majority of the                                         humidity and lower temperature) the ECCs provide less value
+participants also indicated their vegetables benefited from                                  in Sikasso, as the need for improved storage is not as great and
+improved protection from animals and insects when stored in                                  the higher humidity reduces the temperature decrease inside
+the clay pot cooler, which is a common problem for the                                       the ECCs. The reported shelf life for most commonly stored
+previous storage methods such as woven baskets, plastic and                                  vegetables in Mopti (eggplant, tomatoes, peppers, and okra) is
+metal containers, and vegetables spread on a wet sack or sand                                similar in each type of ECC, and no statistically significant
+or near the family water pot. Other advantages the participants                              differences could be determined. This is potentially due to the
+cited as a consequence of the improved storage include                                       relatively small sample size for each type of device and the
+increased monetary savings, an increased availability of                                     lack of direct comparison in many cases (many of the
+vegetables for their family, improved hygiene of the                                         participants only used one type of ECC).
+vegetables, convenience, and less time spent traveling to the
+market.                                                                                          Household participants were asked about the shelf life of
+                                                                                             the five most commonly stored vegetables (eggplant, tomatoes,
+    The most commonly cited disadvantage of the clay pot                                     hot pepper, cucumber, and cabbage) in their previously storage
+coolers was the seepage of water into the inner pot, and several                             method and the clay pot cooler that they received as a part of
+participants noted that the water inside the storage area caused                             this study. Because the ambient weather conditions vary across
+cabbage to spoil. It is interesting to note that participants with                           seasons, the participants were asked to report the shelf life of
+the pot-in-pot storage devices did not report water seepage. It is                           each vegetable in each storage method in both the dry season
+likely that the water seepage was only observed in the clay pot                              and rainy season. A summary of these responses is shown in
+coolers with a pot-in-dish configuration due to the plastic dish,                            Table 4.
+which is impermeable to water. In the case of the pot-in-pot
+configuration the outer pot is permeable to water, allowing for
+excess water to leave through the bottom of the pot, instead of
+seeping into the inner pot. For the pot-in-dish configuration,
+the seepage of water into the interior pot could potentially be
+    For all of the vegetables the average reported shelf life was                                                V. SUMMARY OF FINDINGS
+slightly longer in the rainy season compared to the dry season,
+for both the previously used storage method and the clay pot                                     The results of this study indicate that evaporative cooling
+coolers. This result is expected, as the more humid and cooler                               devices such as ECCs and clay pot coolers have the potential to
+ambient conditions in the rainy season are more favorable for                                benefit off-grid populations who have limited electricity
+the storage of the vegetables in question.                                                   access, as well as on-grid populations in Mali who face high
+                                                                                             electricity and/or equipment costs for refrigerators, by offering
+    Despite large variance in the shelf life data collected from                             a low-cost option for improved vegetable cooling and storage.
+the participant interviews, it can be determined that the clay pot                           Evaporative cooling can improve vegetable storage shelf life
+coolers provide improved shelf life compared to the previous                                 by providing:
+methods of storage used by the participants. The average
+reported shelf life of the vegetables was 87% longer in the clay                                  · A stable storage environment with low temperature
+pot coolers than in the previous methods of storage, for all of                                         and high humidity, which reduces water loss and
+the vegetables in both the rainy and dry season. This result is                                         spoilage in most vegetables
+expected based on the sensor data, which show an average
+decrease in temperature and an increase in humidity inside the                                    · Protection from animals and insects that contaminate
+clay pot coolers as compared to the ambient temperature                                                 and eat the vegetables
+outside the clay pot coolers ­ which are the conditions that the
+vegetables are exposed to in the most common storage                                             The improved storage environment can have positive
+methods such as a woven basket or metal and plastic container.                               impacts including reduced post-harvest losses, less time spent
+                                                                                             traveling to the market, monetary savings, and increased
+    In addition to the average shelf life reported for vegetable                             availability of vegetables for consumption. These devices can
+storage in clay pot coolers compared to the previous methods                                 also have farther-reaching impacts, particularly on women,
+of storage, it is useful to look at the over 500 direct                                      who often make pottery and could benefit economically from
+comparisons of the shelf life for vegetables from individual                                 producing and selling clay pots.
+participants. For the dry season, 87% of the participants
+indicated a longer shelf life for specific vegetables in the clay                                The results of this research demonstrate that ECCs made of
+pot cooler, compared to their previous method of storage. Six                                brick are superior to ECCs made of straw or burlap sacks.
+percent (6%) of respondents indicated the same shelf life with                               Brick ECCs provide a more stable low temperature and high
+the clay pot cooler as their previous method of storage, and 7%                              humidity environment, are easier to refill with water, and
+of respondents indicated a longer shelf life with their previous                             provide protection from animals and insects. Due to these
+method. Similarly, in the rainy season, 63%, 21%, and 16% of                                 considerations, straw and sack ECCs are not recommended.
+the participants indicated the shelf life for specific vegetables
+in the clay pot cooler, was longer, the same, and shorter,                                       When comparing clay pot coolers, devices with the pot-in-
+respectively, in comparison to their previous method of                                      pot configuration provided a greater temperature decrease than
+storage. The differences in shelf life between the three types of                            the clay pot coolers with the pot-in-dish configuration. Both
+clay pot coolers were not statistically significant, due to the                              types of devices performed similarly on other metrics such as
+large variance and lack of direct comparison between the three                               interior humidity, ease of watering, and protection from
+clay pot cooler types by individual participants                                             animals and insects.
+
+    It should be noted that non-electric evaporative cooling                                     Ninety of the respondents reported that after receiving the
+devices ­ such as ECCs and clay pot coolers ­ are not suitable                               clay pot coolers they were no longer using any of their
+for items that require sustained temperatures below 20 °C                                    previous storage methods, indicating that the clay pot coolers
+(medicine, meat, and dairy products) or foods that require a                                 meet the vegetable storage needs of most households.
+low humidity environment (onions, coffee, garlic, millet, and
+other grains).                                                                                   These results indicate that there are relatively loose design
+                                                                                             constraints for constructing a clay pot cooler that provides a
+Table 4: Shelf life of common vegetables stored in clay pot coolers in Mopti.                basic level of performance, even if not optimized, creating an
+                                                                                             opportunity for locally available materials to be repurposed to
+                                                                                             create an effective clay pot cooler for vegetable cooling and
+                                                                                             storage.
+
+                                                                                             Table 5: Summary of key characteristics for each evaporative cooling device.
+
+a The first number in the shelf life is the mean, followed by the standard deviation.        *For the data provided, the ambient relative humidity was less than 40% and the average
+b The shelf life reported for the previous method of storage used by the participant,        daily temperature was between 29 °C and 37 °C.
+
+including woven baskets, metal and plastic containers, near the family water jar, on top of
+
+wet sand or sack.
+c The shelf life listed is under the optimal storage conditions listed (McGregor, 1989).
+                      VI. RECOMMENDATIONS                                                     ACKNOWLEDGMENTS
+
+    The most important first step for prospective users,             Study design and report preparation: Dan Frey (MIT),
+producers, or promoters of ECCs and clay pot coolers is to           Kendra Leith (MIT), and Fatimata Diallo Cisse (Institut
+consider the suitability of evaporative cooling devices for the      d'Economie Rurale).
+specific context of interest by answering the question: Does the
+technology have the potential to effectively meet the needs of       Sensor preparation and data analysis (MIT, unless
+the intended users? The following factors can be used to             specified otherwise): Amit Ghandi, Julia Heyman, Claire
+determine if evaporative cooling devices are suitable for a          Nobuhara, Cali Gallardo, and Prithvi Sundar (Sensen).
+specific context [11]:
+                                                                     Data collection (World Vegetable Center, unless specified
+     · Operating conditions: Specific conditions are                 otherwise): Mamadou Togo, Safiatou Sanogo, Fatogoma
+           required for evaporative cooling devices to effectively   Tanou, Alpha Diallo, Gaoussou Diallo, Yaya Togola, Siaka
+           operate: low humidity, high temperature, access to        Traore, Issaka Togo, Amassagou Guindo, Nouhoum Guindo,
+           water, and a shady, well-ventilated location.             Emmanuel Dougnon, Oumar Coulibaly, Babagalle Diallo,
+                                                                     Karim Berthe, Wubetu Bihon Legesse, and Aliou Coulibaly
+     · Need: The storage conditions provided by                      (University of Bamako).
+           evaporative cooling devices must meet the user's
+           needs, and the need for improved vegetable storage        Feedback on research outputs: Joanne Mathias (MIT),
+           must occur during times of the year when evaporative      Lauren McKown (MIT), Nancy, Adams (MIT), Anish Paul
+           cooling devices can operate effectively.                  Antony (MIT), Megha Hegde (MIT), Wubetu Bihon Legesse
+                                                                     (World Vegetable Center), Shanti Kleiman (Mercy Corps),
+     · Value: The cost of the ECC or clay pot cooler must            Sandrine Chetail (Mercy Corps), Sory Mariko (Aga Khan
+           be affordable and justified by the benefits that will be  Development Network), Quang Truong (Evaptainers), and
+           realized due to the improved storage provided.            Peter Rinker (Movement e.V.).
+
+    If evaporative cooling devices are deemed suitable for a                                       REFERENCES
+given context, the key factors for increasing their use are
+awareness, availability, quality, and affordability in the specific  [1] Matsumoto-Izadifar, Y. (2008). Mali ­ Beyond Cotton, Searching for
+region. If the devices can meet a community or region's              "Green Gold". OCED Development Center.
+vegetable cooling and storage needs, the following steps             [2] Gorny, J. R. (2001). A summary of CA and MA requirements and
+should be taken to increase their dissemination:                     recommendations for fresh-cut (minimally processed) fruits and vegetables.
+                                                                     Postharvest Horticulture Series, University of California, Davis.
+     · Identify end users who could benefit from evaporative         [3] Kumar, D. K., Basavaraja, H., & Mahajanshetti, S. B. (2006). An
+           cooling technologies                                      Economic Analysis of Post-Harvest Losses in Vegetables in Karnataka (Vol.
+                                                                     61). Indian Journal of Agricultural Economics.
+     · Raise awareness of the technology's benefits among            [4] Emana, B., Afari-Sefa, V., Nenguwo, N., Ayana, A., Kebede, D., &
+           prospective end users                                     Mohammed, H. (2017). Characterization of pre- and postharvest losses of
+                                                                     tomato supply chain in Ethiopia (Vol. 6). Agriculture & Food Security.
+     · Increase availability of appropriately designed clay          [5] Kader, A. A. (2005). Increasing Food Availability by Reducing
+           pots; organized production and distribution can           Postharvest Losses of Fresh Produce. Proceedings 5th International
+           increase availability, quality, and affordability         Postharvest Symposium.
+                                                                     [6] McGregor, B. (1989). Tropical Products Transport Handbook. USDA
+    To support the determination of ECCs and clay pot cooler         Office of Transportation, Agricultural Handbook.
+suitability and the devices' proper construction and use we          [7] Roy, K. S., & Khurdiya, D. S. (1982). Keep vegetables fresh in summer
+have created an interactive "Evaporative Cooling Decision            (Vol. 27). Indian Horticulture.
+Making Tool" and an "Evaporative Cooling Best Practices              [8] Roy, S. K., & Khurdiya, D. S. (1985). Zero Energy Cool Chamber (Vol.
+Guide". The intended audience for these resources includes           43). India Agricultural Research Institute: New Delhi, India. Research
+government agencies, nongovernmental organizations, civil            Bulletin.
+society organizations, and businesses that could produce,            [9] Oluwasola, O. (2011). Pot-in-pot Enterprise: Fridge for the Poor.
+distribute, and/or promote ECCs or clay pot coolers. These           UNDP: Growing Inclusive Markets.
+resources and supplementary data are available at:                   [10] Longmone, A. (2003). Evaporative Cooling of Good Products by
+http://d-lab.mit.edu/resources/projects/evaporative-cooling          Vacuum (Vol. 47). Food Trade Review.
+                                                                     [11] Odesola, I. F., & Onwuka, O. (2009). A Review of Porous Evaporative
+    Additional research is needed to determine the most              Cooling for the Preservation of Fruits and Vegetables. (Vol. 10). The Pacific
+effective strategies for increasing the availability and usage of    Journal of Science and Technology.
+evaporative cooling devices, including investigation of:
+
+     · Locations where evaporative cooling devices provide
+           the most value
+
+     · Factors lead producers or entrepreneurs to construct
+           and sell evaporative cooling devices
+
+     · Distribution strategies are most effective in generating
+           sales
+
+     · Factors that lead users to adopt evaporative cooling
+           devices
+
+     · How are evaporative cooling devices used and
+           quantification of the benefits they provide to users
+

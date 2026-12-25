@@ -1,0 +1,7 @@
+<!DOCTYPE html><meta charset=utf-8><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as THREE from 'three'; import { FBXLoader } from 'three/addons/loaders/FBXLoader.js';
+const out = {}; for (const a of ['Male_Adult_11', 'Male_Adult_07', 'Male_Adult_14']) { const o = await new FBXLoader().loadAsync(`/assets/rocketbox/web/${a}/${a}_facial.fbx`); const L = []; let nb = 0; o.traverse((m) => { if (m.isBone) nb++; if (m.isMesh) L.push([m.name, m.isSkinnedMesh, m.geometry.attributes.position.count, (Array.isArray(m.material) ? m.material : [m.material]).map((x) => x.name), m.geometry.groups.length, Object.keys(m.morphTargetDictionary || {})]); }); out[a] = { nb, L }; }
+console.error(JSON.stringify(out['Male_Adult_11']).slice(0, 280)); window.R = out; await fetch('/x'); document.title = 'ok';
+const s = JSON.stringify(out, null, 0); for (let i = 0; i < s.length && i < 7000; i += 280) console.error(s.slice(i, i + 280));
+window.jobs = () => []; window.ready = true;
+</script>

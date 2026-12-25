@@ -1,0 +1,318 @@
+
+Implementation • Handpump Technology - Rural Water Supply Network
+Notice
+Translation of text on this website is automated so please note that some organisation names may not display correctly and that translation of some technical terms may not be completely accurate.
+Close
+Sprache auswählen
+Deutsch
+Afrikaans
+Albanisch
+Amharisch
+Arabisch
+Armenisch
+Aserbaidschanisch
+Assamesisch
+Aymara
+Bambara
+Baskisch
+Belarussisch
+Bengalisch
+Bhojpuri
+Birmanisch
+Bosnisch
+Bulgarisch
+Cebuano
+Chichewa
+Chinesisch (traditionell)
+Chinesisch (vereinfacht)
+Dänisch
+Dhivehi
+Dogri
+Esperanto
+Estnisch
+Ewe
+Filipino
+Finnisch
+Französisch
+Friesisch
+Galizisch
+Georgisch
+Griechisch
+Guarani
+Gujarati
+Haitianisch
+Hausa
+Hawaiisch
+Hebräisch
+Hindi
+Hmong
+Igbo
+Ilokano
+Indonesisch
+Irisch
+Isländisch
+Italienisch
+Japanisch
+Javanisch
+Jiddisch
+Kannada
+Kasachisch
+Katalanisch
+Khmer
+Kinyarwanda
+Kirgisisch
+Konkani
+Koreanisch
+Korsisch
+Krio
+Kroatisch
+Kurdisch (Kurmandschi)
+Kurdisch (Sorani)
+Lao
+Latein
+Lettisch
+Lingala
+Litauisch
+Luganda
+Luxemburgisch
+Maithili
+Malagasy
+Malayalam
+Malaysisch
+Maltesisch
+Maori
+Marathi
+Mazedonisch
+Meitei (Manipuri)
+Mizo
+Mongolisch
+Nepalesisch
+Niederländisch
+Norwegisch
+Odia (Oriya)
+Oromo
+Paschtu
+Persisch
+Polnisch
+Portugiesisch
+Punjabi
+Quechua
+Rumänisch
+Russisch
+Samoanisch
+Sanskrit
+Schottisch-Gälisch
+Schwedisch
+Sepedi
+Serbisch
+Sesotho
+Shona
+Sindhi
+Singhalesisch
+Slowakisch
+Slowenisch
+Somali
+Spanisch
+Sundanesisch
+Swahili
+Tadschikisch
+Tamil
+Tatarisch
+Telugu
+Thailändisch
+Tigrinya
+Tschechisch
+Tsonga
+Türkisch
+Turkmenisch
+Twi
+Uigurisch
+Ukrainisch
+Ungarisch
+Urdu
+Usbekisch
+Vietnamesisch
+Walisisch
+Xhosa
+Yoruba
+Zulu
+Powered by
+Google Übersetzer
+Select Language
+English
+Afrikaans
+Albanian
+Arabic
+Armenian
+Azerbaijani
+Basque
+Belarusian
+Bengali
+Bosnian
+Bulgarian
+Catalan
+Cebuano
+Chinese (Simplified)
+Chinese (Traditional)
+Croatian
+Czech
+Danish
+Dutch
+Esperanto
+Estonian
+Filipino
+Finnish
+French
+Galician
+Georgian
+German
+Greek
+Gujarati
+Haitian Creole
+Hausa
+Hebrew
+Hindi
+Hmong
+Hungarian
+Icelandic
+Igbo
+Indonesian
+Irish
+Italian
+Japanese
+Javanese
+Kannada
+Khmer
+Korean
+Lao
+Latin
+Latvian
+Lithuanian
+Macedonian
+Malay
+Maltese
+Maori
+Marathi
+Mongolian
+Nepali
+Norwegian
+Persian
+Polish
+Portuguese
+Punjabi
+Romanian
+Russian
+Serbian
+Slovak
+Slovenian
+Somali
+Spanish
+Swahili
+Swedish
+Tamil
+Telugu
+Thai
+Turkish
+Ukrainian
+Urdu
+Vietnamese
+Welsh
+Yiddish
+Yoruba
+Zulu
+About
+RWSN Vision, Mission and Strategy
+RWSN People
+The RWSN Story
+RWSN Financial Info
+Contact & Terms of Use
+Data Privacy Policy
+Themes
+Self-Supply
+Sustainable Groundwater Development
+Leave No One Behind
+Sustainable Services
+Data for Action
+Multiple use water services (MUS)
+Water Quality and Safety
+Knowledge
+Library
+Events
+Webinars
+Book a Sponsored Webinar
+Regions & Countries
+RWSN Blog
+Join and collaborate
+Join as an individual or organisation
+RWSN member organisations
+Partners
+Collaborations & Projects
+RWSN Activities and Services
+Mentoring programme
+Implementation • Handpump Technology
+India Mark II
+The India Mark II Pump is a robust conventional lever action handpump. It is designed for heavy-duty use, serving communities of 300 persons. The maximum recommended lift is 50 m.
+The India Mark II is a public domain pump defined by Indian Standards and RWSN specifications. The India Mark II pump is not corrosion resistant.
+It requires special skills for installation as well as for the maintenance; it is not considered to be a VLOM pump.
+National Standards
+Indian Bureau of Standards:
+IS 8035
+:1999  Handpump - Shallow Well
+IS 12732
+: Deepwell Handpump - Nomenclature Identification and Packaging of Components
+IS 15500 : Part 1 to 8: 2004 -
+Deepwell handpumps components and special tools
+Description
+The INDIA Mark II Pump is a conventional lever action handpump and is subject to Indian Standard IS 9301. This pump has a pump head, pump stand and a handle of galvanised steel. The down hole components exist of a brass lined cast iron cylinder with a footvalve and a plunger of brass.
+The plunger has a double nitrile rubber cup seal, the rising main is a Ø32 mm GI pipe and the pump rods are of galvanised steel with threaded connectors. This pump is not corrosion resistant and should not be used in areas with aggressive water ( pH value < 6.5).
+Local manufacturing
+All “above ground components” have a potential for local manufacturing, all the other parts need a high degree of quality control to ensure a reliable operation. The cost of the tooling requirement is substantial and therefore the number of manufacturer will be limited.
+Installation
+The installation of the INDIA Mark II Pump need well trained area mechanics or a mobile team with lifting tackle and comprehensive tool kit.
+Material
+Pump head
+galvanised steel
+Handle
+galvanised steel
+Pump stand
+galvanised steel
+Pump rods
+galvanised steel
+Rising main
+galvanised GI pipe
+Pump cylinder
+cast iron / brass
+Plunger/footvalve
+brass
+Technical data
+Cylinder diameter (mm):
+63.5
+Maximum Stroke (mm):
+125
+Approx. discharge at about 75 watt input m3/h:
+at 10 m head 1.8
+at 15 m head 1.3
+at 20 m head 1.0
+at 25 m head 0.9
+at 30 m head 0.8
+Pumping lift (m):
+10 – 50
+Population served (nos.):
+300
+Households (nos.):
+30
+Water consumption (lpcd):
+15 – 20
+Type of well:
+borehole
+Maintenance
+This pump has limited “Community Management Potential”, but it is reliable and popular with the communities. To service the INDIA Mark II Pump skills and tools are needed which exceeds the ability of a village-level caretaker. However trained area mechanics can successfully maintain the pump.
+Remarks
+The INDIA Mark II is a public domain handpump.
+Further Information
+RWSN: India Mark Handpump Specifications (Revision 2-2007)
+RWSN: Manuals on Drinking Water Supply. Volume 7: Water Lifting
+RWSN: Installation & Maintenance Manual for the India Mark II Handpump
+WEDC Video on India Mark II
+This website uses cookies and analytics software to help us understand how this website is used so that we can make it better. read more
+Got it!

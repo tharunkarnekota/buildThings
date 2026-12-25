@@ -1,0 +1,259 @@
+SOURCE: https://en.wikipedia.org/wiki/Block_and_tackle
+Block and tackle - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Overview
+2
+Mechanical advantage
+Toggle Mechanical advantage subsection
+2.1
+Rove to advantage
+2.2
+Rove to disadvantage
+2.3
+Friction
+3
+Mid-line attachment
+4
+See also
+5
+Notes
+6
+References
+7
+Further reading
+8
+External links
+Toggle the table of contents
+Block and tackle
+27 languages
+Afrikaans
+العربية
+Asturianu
+Беларуская
+Български
+Català
+Deutsch
+Esperanto
+Español
+Français
+Galego
+Hrvatski
+Italiano
+Қазақша
+Lëtzebuergesch
+Ligure
+Norsk nynorsk
+Norsk bokmål
+Polski
+Português
+Runa Simi
+Русский
+Srpskohrvatski / српскохрватски
+Svenska
+Українська
+Oʻzbekcha / ўзбекча
+Tiếng Việt
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+System of two or more pulleys and a rope or cable
+A "gun tackle" rove "to disadvantage"
+A block and tackle , [ 1 ] [ 2 ] purchase , or only tackle [ 3 ] is a system of two or more pulleys with a rope or cable threaded between them, used to provide tension and lift heavy loads. [ 4 ] : 223
+The pulleys are assembled to form blocks and then blocks are paired so that one is fixed and one moves with the load. The rope is threaded through the pulleys to provide mechanical advantage that amplifies the force applied to the rope. [ 5 ]
+Hero of Alexandria described cranes formed from assemblies of pulleys in the first century. Illustrated versions of Hero's Mechanica (a book on raising heavy weights) show early block and tackle systems. [ 6 ]
+Overview
+[ edit ]
+Various ways of rigging a tackle. All these are "rove to disadvantage" [ 7 ] (see below).
+A block is a set of pulleys or sheaves mounted on a single frame. An assembly of blocks with a rope threaded through the pulleys is called tackle. The process of threading ropes or cables through blocks is called " reeving ", and a threaded block and tackle is said to have been "rove". [ 8 ] A block and tackle system amplifies the tension force in the rope to lift heavy loads. They are common on boats and sailing ships , where tasks are often performed manually, as well as on cranes and drilling rigs , where once rove, the tasks are performed by heavy equipment.
+In the diagram shown here, the number of rope sections of the tackles shown is as follows:
+Gun tackle: 2
+Luff tackle: 3
+Double tackle: 4
+Gyn tackle: 5
+Threefold purchase: 6
+Note that in the gun tackle, double tackle and threefold purchase, both blocks have the same number of pulleys (one, two and three, respectively) whereas the Luff tackle and Gyn tackle have mis-matched blocks with differing numbers of pulleys.
+Mechanical advantage
+[ edit ]
+A gun tackle has a single pulley in both the fixed and moving blocks with 2 rope parts ( n ) supporting the load (F B ) of 100 N. The mechanical advantage is 2, requiring a force of only 50 N to lift the load.
+A block and tackle is characterized by the use of a single continuous rope to transmit a tension force around one or more pulleys to lift or move a load. Its mechanical advantage is the number of parts of the rope that act on the load. The mechanical advantage of a tackle dictates how much easier it is to haul or lift the load.
+If frictional losses are neglected, the mechanical advantage of a block and tackle is equal to the number of parts in the line that either attach to or run through the moving blocks—in other words, the number of supporting rope sections.
+Rove to advantage
+[ edit ]
+An ideal block and tackle with a moving block supported by n rope sections has the mechanical advantage (MA),
+M A = F B F A = n ,
+where F A is the hauling (or input) force and F B is the load.
+Consider the set of pulleys that form the moving block and the parts of the rope that support this block. If there are n of these parts of the rope supporting the load F B , then a force balance on the moving block shows that the tension in each of the parts of the rope must be F B /n. This means the input force on the rope is F A = F B /n. Thus, the block and tackle reduces the input force by the factor n.
+A double tackle has two pulleys in both the fixed and moving blocks with four rope parts (n) supporting the load (F B ) of 100 N. The mechanical advantage is 4, requiring a force of only 25 N to lift the load.
+Separation of the pulleys in the gun tackle show the force balance that results in a rope tension of W/2.
+Separation of the pulleys in the double tackle show the force balance that results in a rope tension of W/4.
+Ideal mechanical advantage correlates directly with velocity ratio . The velocity ratio of a tackle is the ratio between the velocity of the hauling line to that of the hauled load. A line with a mechanical advantage of 4 has a velocity ratio of 4:1. In other words, to raise a load at 1 metre per second , the hauling part of the rope must be pulled at 4 metres per second. Therefore, the mechanical advantage of a double tackle is 4.
+Rove to disadvantage
+[ edit ]
+The mechanical advantage of any tackle can be increased by interchanging the fixed and moving blocks so the rope is pulled in the direction of the load movement. In this case the block and tackle is said to be "rove to advantage". [ 9 ]
+"Rove to advantage" – where the pull on the rope is in the same direction as that in which the load is to be moved. The hauling part is pulled from the moving block. [ 7 ]
+"Rove to disadvantage" – where the pull on the rope is in the opposite direction to that in which the load is to be moved. The hauling part is pulled from the fixed block. [ 7 ]
+Diagram 3 shows three rope parts supporting the load W , which means the tension in the rope is W/3 . Thus, the mechanical advantage is three-to-one.
+By adding a pulley to the fixed block of a gun tackle the direction of the pulling force is reversed though the mechanical advantage remains the same, Diagram 3a. This is an example of the Luff tackle.
+Diagram 3: The gun tackle "rove to advantage" has the rope attached to the moving pulley. The tension in the rope is W/3 yielding an advantage of three.
+Diagram 3a: The Luff tackle adds a fixed pulley "rove to disadvantage". The tension in the rope remains W/3 yielding an advantage of three.
+The decision of which to use depends on pragmatic considerations for the total ergonomics of working with a particular situation. Reeving to advantage is the most efficient use of equipment and resources. For example, if the load is to be hauled parallel to the ground, reeving to advantage enables the pulling force to be in the direction of the load movement, allowing obstacles to be managed more easily.
+Reeving to disadvantage adds an extra sheave to change the direction of the pulling line to a potentially more ergonomic direction, which increases friction losses without improving the velocity ratio. Situations in which reeving to disadvantage may be more desirable include lifting from a fixed point overhead--the additional pulley allows pulling downwards instead of upwards so that the weight of the lifter can offset the weight of the load, or allows pulling sideways, enabling multiple lifters to combine effort.
+Friction
+[ edit ]
+Wooden block on a sailing ship shows friction.
+The formula used to find the effort required to raise a given weight using a block and fall:
+F a = L N 1 𝑒𝑓𝑓
+where F a is the force applied to the hauling part of the line (the input force), L is the weight of the load (the output force), N is the ideal mechanical advantage of the system (which is the same as the number of segments of line extending from the moving block), and 𝑒𝑓𝑓 is the mechanical efficiency of the system (equal to one for an ideal frictionless system; a fraction less than one for real-world systems with energy losses due to friction and other causes). If S is the number of sheaves in the purchase, and there is a roughly x % loss of efficiency at each sheave due to friction, then: [ 10 ] [ 11 ]
+1 𝑒𝑓𝑓 ≈ 1 + S x 100 .
+This approximation is more accurate for smaller values of S and x . [ 11 ] A more precise estimate of efficiency is possible by use of the sheave friction factor, K (which may be obtainable from the manufacturer or published tables [ 12 ] ). The relevant equation is: [ 12 ]
+𝑒𝑓𝑓 = K N − 1 K S N ( K − 1 ) .
+Typical K values are 1.04 for roller bearing sheaves and 1.09 for plain bearing sheaves (with wire rope). [ 12 ]
+The increased force produced by a tackle is offset by both the increased length of rope needed and the friction in the system. In order to raise a block and tackle with a mechanical advantage of 6 a distance of 1 metre, it is necessary to pull 6 metres of rope through the blocks. Frictional losses also mean there is a practical point at which the benefit of adding a further sheave is offset by the incremental increase in friction which would require additional force to be applied in order to lift the load. Too much friction may result in the tackle not allowing the load to be released easily, [ notes 1 ] or by the reduction in force needed to move the load being judged insufficient because undue friction has to be overcome as well.
+Mid-line attachment
+[ edit ]
+When installing a block on an existing line, it is often inconvenient at best to thread the rope through the block to be added.
+Open blocks have a space wide enough between the fixed cheeks to be able to slide the pulley over the rope. These can be extremely small and light while retaining significant strength due to the lack of moving parts.
+A swing cheek block is a special kind of block which can be opened to engage with a bight , without the necessity to thread the rope through the block or remove the load from the end of the rope. The snatch block is also the load lifting pulley in certain arrangements, such as during use in a recovery operation. [ 13 ]
+Three vintage snatch blocks showing the "snatch" closed, opened, and securely moused
+[</span>icon<span typeof=\"mw:Entity\" id=\"mwAWs\">]</span>","txt":"[icon]"}]]}'> This section needs expansion . You can help by adding missing information . ( September 2017 )
+A swing cheek block is a special kind of block which can be opened to engage with a bight, without the necessity to thread the rope through the block or remove the load from the end of the rope. The snatch block is also the load lifting pulley in certain arrangements, such as during use in a recovery operation
+Swing cheek blocks may be roughly divided into two categories:
+Swing cheek pulleys: used for light loads or redirection of forces, usually with a single pulley wheel (though multiple sheaves/cheeks are not uncommon) and an attachment point (or several) for a carabiner or sling. The cheeks are not fixed or locked in position aside from the device used to secure them to the load or rigging point.
+Examples of use (in an arboricultural setting) include: tail minding/tending, and for setting a rigging point in the tree above the cut to take place—a positive rigging situation.
+Snatch or impact blocks: used for heavier loads and more dynamic rigging, the cheeks of these blocks are fixed in place with a pin which locks into the opposite cheek. This pin may form part of the axle for a second pulley, which is secured to the load or rigging point with a soft sling, rather than a solid device such as a shackle. This allows for more even distribution of forces to the faces where the forces will be applied, as opposed to a carabiner or shackle, where the forces are applied more strongly to corners and edges, increasing risk of deformation or damage.
+Examples of use (again, in relation to tree care ) may include setting a block below the current cut, resulting in a "negative" rigging situation, in which shock loads can be significant—especially if removing large sections of vertical stem.
+See also
+[ edit ]
+Crane (machine) – Type of machine
+Deadeye – Item used in rigging of sailing ships
+Differential pulley – Self-balancing mechanical lifting hoist
+Tripod – Portable three-legged frame or stand
+Trucker's hitch – Type of knot
+Two six heave – Phrase used to coordinate team pulling Pages displaying short descriptions of redirect targets
+Winch – Mechanical device used to adjust rope tension
+Z-drag – Method of increasing the pull on a rope
+Notes
+[ edit ]
+↑ Friction may mean that the rope in a tackle "bunches" and jams when the force is released if the tackle has too much friction for the load to balance, or that the tackle does not "lower" the load
+References
+[ edit ]
+↑ "Tackle" can be / ˈ t eɪ k əl / in this usage.
+↑ [ dead link ] "Royal Canadian Sea Cadets - Master Lesson Plan - Level T\\\2" (PDF) . Archived from the original (PDF) on 2013-03-09 . Retrieved 2009-12-27 .
+↑ Manual of military engineering
+↑ Mayne, Richard (2000). The language of sailing . Chicago, Ill.: Fitzroy Dearborn. ISBN 978-1-579-58278-4 .
+↑ Ned Pelger, ConstructionKnowledge.net
+↑ A. P. Usher, A History of Mechanical Inventions , Harvard University Press, 1929 (Dover Publications, revised edition, 2011, ISBN 978-0486255934 )
+1 2 3 MacDonald, Joseph A (14 January 2009). Handbook of Rigging: For Construction and Industrial Operations . McGraw-Hill Professional. p. 376. ISBN 978-0-07-149301-7 . Tackle may be rigged to advantage - where the pull on the rope is in the same direction as that in which the load is to be moved; or it may be rigged to disadvantage - where the pull on the rope is in the opposite direction of that in which the load is to be moved
+↑ wiktionary:reeve
+↑ sccheadquarters.com seamanship reference Archived November 11, 2011, at the Wayback Machine
+↑ Notes on cargo work: Kemp and Young. 3rd Edition. ISBN 0-85309-040-8 Page 4
+1 2 Glerum, Jay O. (2007-04-03). Stage rigging handbook (3rd ed.). Southern Illinois University Press . pp. 52–54 (320 pages total). ISBN 978-0-8093-2741-6 .
+1 2 3 Recommended Practice on Application Care, and use of Wire Rope for Oil Field Service, Twelfth Edition . American Petroleum Institute . 2005-06-01. p. 33.
+↑ Mathews, Lisa (2016-02-02). "What is a Snatch Block?" . US Cargo Control Blog . Archived from the original on 2019-12-19 . Retrieved 2019-12-19 .
+Further reading
+[ edit ]
+M. Oppolzer, T. Wahls: I Like To Move It. Flaschenzüge in der Seiltechnik. Hamburg 2019, ISBN 978-3-9820618-0-1 .
+Rescue Technician: Operational Readiness for Rescue Providers. St. Louis, Missouri 1998, ISBN 0-8151-8390-9 .
+External links
+[ edit ]
+Pulley System (Model and demonstration) HTML5 app by Walter Fendt
+Sailing tackle animations, nomenclature, and table of mechanical advantages Archived 2016-03-04 at the Wayback Machine at Smack Dock Soundings 16
+Authority control databases GND
+Retrieved from " https://en.wikipedia.org/w/index.php?title=Block_and_tackle&oldid=1386772471 "
+Categories : Machines
+Kinematics
+Simple machines
+Hidden categories: Articles with short description
+Short description is different from Wikidata
+All articles with dead external links
+Articles with dead external links from July 2022
+Webarchive template wayback links
+Articles to be expanded from September 2017
+All articles to be expanded
+Pages displaying short descriptions of redirect targets via Module:Annotated link
+This page was last edited on 20 November 2026, at 13:55 (UTC) .
+Page was rendered with Parsoid .
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License ;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy . Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc. , a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Block and tackle
+27 languages
+Add topic
