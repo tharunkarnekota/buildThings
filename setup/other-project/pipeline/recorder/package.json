@@ -1,0 +1,1 @@
+{ "name": "y2w-recorder", "private": true, "type": "module", "dependencies": { "playwright": "^1.57.0" } }

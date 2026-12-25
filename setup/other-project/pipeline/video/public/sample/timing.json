@@ -1,0 +1,113 @@
+{
+ "duration": 23.245,
+ "voice": "am_michael",
+ "lines": [
+  {
+   "id": "meter",
+   "text": "Last week, I had twelve percent of my AI usage left, and about two hours before the limit reset.",
+   "start": 0.0,
+   "end": 6.507,
+   "captions": [
+    {
+     "text": "Last week, I had twelve",
+     "start": 0.0,
+     "end": 1.609
+    },
+    {
+     "text": "percent of my AI usage",
+     "start": 1.609,
+     "end": 3.148
+    },
+    {
+     "text": "left, and about two hours",
+     "start": 3.148,
+     "end": 4.897
+    },
+    {
+     "text": "before the limit reset.",
+     "start": 4.897,
+     "end": 6.507
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "text": "So I asked myself a simple question. Where did all my tokens actually go?",
+   "start": 6.857,
+   "end": 11.913,
+   "captions": [
+    {
+     "text": "So I asked myself",
+     "start": 6.857,
+     "end": 8.085
+    },
+    {
+     "text": "a simple question.",
+     "start": 8.085,
+     "end": 9.385
+    },
+    {
+     "text": "Where did all my",
+     "start": 9.385,
+     "end": 10.54
+    },
+    {
+     "text": "tokens actually go?",
+     "start": 10.54,
+     "end": 11.913
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "text": "I built a tool to find out. And the answer surprised me.",
+   "start": 12.263,
+   "end": 16.039,
+   "captions": [
+    {
+     "text": "I built a tool",
+     "start": 12.263,
+     "end": 13.242
+    },
+    {
+     "text": "to find out.",
+     "start": 13.242,
+     "end": 14.081
+    },
+    {
+     "text": "And the answer surprised me.",
+     "start": 14.081,
+     "end": 16.039
+    }
+   ]
+  },
+  {
+   "id": "brand",
+   "text": "This is Y 2 Waste Leftover AI Tokens. Don't let them expire. Build something useful.",
+   "start": 16.389,
+   "end": 22.895,
+   "captions": [
+    {
+     "text": "This is Y 2",
+     "start": 16.389,
+     "end": 17.272
+    },
+    {
+     "text": "Waste Leftover AI Tokens.",
+     "start": 17.272,
+     "end": 19.281
+    },
+    {
+     "text": "Don't let them expire.",
+     "start": 19.281,
+     "end": 21.048
+    },
+    {
+     "text": "Build something useful.",
+     "start": 21.048,
+     "end": 22.895
+    }
+   ]
+  }
+ ]
+}

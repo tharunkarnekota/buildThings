@@ -1,0 +1,13 @@
+- [Channel voice: Maddy](channel-voice-maddy.md) — locked ElevenLabs Telugu voice, ID and model
+- [7-step video process](video-7-step-process.md) — user's fixed order from research to upload text
+- [YouTube channel](youtube-channel.md) — correct handle, niche, what gets views
+- [Reference style guide](reference-style-guide.md) — read before every video; update when new references appear
+- [Earshot listening setup](earshot-listening-setup.md) — shell command that works when the MCP tools say torch is missing
+- [Locked hero: Arun](heroes-folder.md) — use in every video (replaced Arjun); files, loader, engine location
+- [Video engine setup](video-engine-setup.md) — shared engine, render/mix/cover commands, render time, traps
+- [Videos 002 to 004](videos-002-to-004.md) — first three full Shorts; what is approved, what still needs user feedback
+- [Overnight authority](autonomy-overnight.md) — videos 002 to 004 can be finished without approval stops
+- [Closing line and music](closing-line-and-music.md) — LOCKED: slow harp and piano at 20 dB under voice (SOUND_LOCK.md); fixed like/share/subscribe line
+- [Keep laptop awake](keep-laptop-awake.md) — start keep-awake first in every job, stop it at the end
+- [Cover and titles](cover-and-titles.md) — short bold English words on covers; every title in English and Telugu
+- [GitHub and new laptop](github-and-new-laptop.md) — private repo buildThings, LFS, setup folder, install prompt

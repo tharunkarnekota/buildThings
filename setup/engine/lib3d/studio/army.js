@@ -1,0 +1,53 @@
+// Army engineering: Bailey bridge parts, the bridge that grows and rolls over a river, rollers, trucks, floodlights, plain olive uniforms. No flags, names or badges.
+import { THREE, std, mesh, clamp, lerp } from './lib.js';
+import { V, put, rbox, metal, physical, glowing } from './look.js';
+import { rod, disc, plate } from './shape.js';
+import { pbr } from './load.js';
+import { canvasTex, glowSprite } from './kit.js';
+import { bake, wheel } from './road.js';
+import { actor } from '/lib3d/people.js';
+const PI = Math.PI;
+// ---------- olive uniforms: covers flags, names and badges on soldier textures with camouflage from the same cloth
+// [x, y, w, h, from x, from y] on a 1000 x 1000 grid of the body texture
+const PATCH = { Military_Male_02: [[124, 520, 88, 114, 60, 660], [394, 540, 72, 28, 380, 700], [482, 582, 44, 42, 400, 720], [790, 522, 92, 116, 800, 660]], Military_Male_05: [[128, 504, 88, 108, 90, 655], [392, 540, 70, 28, 380, 700], [536, 540, 72, 28, 560, 700], [484, 584, 42, 38, 400, 720], [794, 508, 84, 102, 840, 655]], Military_Female_01: [] };
+export function plainUniform(dir, dress, extra = null) {
+  const a = actor(dir); dress(a); const seen = new Set();
+  a.obj.traverse((o) => { if (!o.isMesh) return; for (const m of [].concat(o.material)) { if (!m.map || !m.map.image || seen.has(m)) continue; seen.add(m); const im = m.map.image, w = im.width, h = im.height, c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0); const body = /body/.test(m.name || ''), k = w / 1000;
+    if (body) for (const [x, y, pw, ph, sx, sy] of extra || PATCH[dir] || []) { const t = document.createElement('canvas'); t.width = Math.ceil(pw * k); t.height = Math.ceil(ph * k); t.getContext('2d').drawImage(im, sx * k, sy * k, pw * k, ph * k, 0, 0, t.width, t.height); g.drawImage(t, x * k, y * k); }
+    const d = g.getImageData(0, 0, w, h), p = d.data; for (let i = 0; i < p.length; i += 4) { const r = p[i], gg = p[i + 1], b = p[i + 2], s = Math.max(0, Math.min(1, (34 - (r - b)) / 14)) * (gg >= r - 12 ? 1 : 0); if (s) { p[i] = r * (1 - 0.3 * s); p[i + 1] = gg * (1 - 0.3 * s); p[i + 2] = b * (1 - 0.5 * s); } } g.putImageData(d, 0, 0);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.flipY = m.map.flipY; t.wrapS = m.map.wrapS; t.wrapT = m.map.wrapT; m.map = t; m.needsUpdate = true; } });
+}
+// ---------- Bailey panel: 3.05 m long, 1.45 m high, along x, centre at the middle of the lower edge
+export const BAY = 3.05, PH = 1.45;
+export const OLIVE = new THREE.MeshStandardMaterial({ color: 0x6f7a50, roughness: 0.55, metalness: 0.35 }), STEEL = new THREE.MeshStandardMaterial({ color: 0x8b9096, roughness: 0.42, metalness: 0.85 });
+export function panel(m = OLIVE, { fine = false } = {}) {
+  const g = new THREE.Group(), L = BAY, c = 0.1; for (const y of [c / 2, PH - c / 2]) { for (const z of [-0.045, 0.045]) { g.add(put(rbox(L - 0.1, c, 0.018, 0.004, m), 0, y, z)); for (const q of [-1, 1]) g.add(put(rbox(L - 0.1, 0.016, 0.05, 0.004, m), 0, y + q * (c / 2 - 0.008), z * 1.35)); }
+    g.add(put(rbox(0.16, 0.095, 0.03, 0.008, m), -L / 2 + 0.05, y, 0)); for (const z of [-0.036, 0.036]) g.add(put(rbox(0.17, 0.095, 0.022, 0.008, m), L / 2 - 0.05, y, z)); }
+  for (const x of [-L / 2 + 0.16, 0, L / 2 - 0.16]) g.add(put(rbox(0.075, PH - 0.12, 0.06, 0.008, m), x, PH / 2, 0)); const D = (x0, y0, x1, y1) => { const l = Math.hypot(x1 - x0, y1 - y0), q = put(rbox(l, 0.06, 0.05, 0.008, m), (x0 + x1) / 2, (y0 + y1) / 2, 0); q.rotation.z = Math.atan2(y1 - y0, x1 - x0); g.add(q); }, h = L / 4; for (const cx of [-h + 0.02, h - 0.02]) for (const sx of [-1, 1]) for (const [a, b] of [[0.1, PH / 2], [PH - 0.1, PH / 2]]) D(cx, a, cx + sx * (h - 0.12), b);
+  if (fine) for (const x of [-L / 2 + 0.02, L / 2 - 0.02]) for (const y of [c / 2, PH - c / 2]) { const k = disc(0.024, 0.1, STEEL, 'z'); k.position.set(x + (x > 0 ? 0.015 : -0.015), y, 0); g.add(k); }
+  return g;
+}
+export const pinM = () => { const g = new THREE.Group(), m = metal(0xd8dce0, 0.2); g.add(disc(0.023, 0.2, m, 'z')); const t = disc(0.023, 0.05, m, 'z', 0.008); t.position.z = 0.125; t.rotation.x = PI / 2; g.add(t, put(rbox(0.075, 0.03, 0.02, 0.006, m), 0, 0, -0.1)); return g; };
+// ---------- the whole bridge as instances. Bay i covers x from front - (i + 1) * BAY to front - i * BAY
+export function makeBailey(n = 26) {
+  const g = new THREE.Group(), O = new THREE.Object3D(), T = new THREE.Group(), F = new THREE.Group(); for (const z of [-2.42, -2.02, 2.02, 2.42]) T.add(put(panel(), 0, 0, z)); for (const s of [-1, 1]) for (const x of [-1.2, 1.2]) T.add(put(rbox(0.06, 0.05, 0.5, 0.01, OLIVE), x, PH - 0.02, s * 2.22));
+  for (const x of [-1.15, 0.38]) { F.add(put(rbox(0.12, 0.02, 5.5, 0.005, OLIVE), x, 0.13, 0), put(rbox(0.02, 0.22, 5.5, 0.004, OLIVE), x, 0.24, 0), put(rbox(0.12, 0.02, 5.5, 0.005, OLIVE), x, 0.35, 0)); for (const s of [-1, 1]) F.add(rod([x, 0.34, s * 2.68], [x, 1.2, s * 2.46], 0.022, OLIVE)); } const dm = pbr('metal_plate', [1, 2]); dm.color.set(0x8a8f86); for (const z of [-1.3, -0.65, 0, 0.65, 1.3]) F.add(put(rbox(BAY - 0.02, 0.05, 0.62, 0.008, dm), 0, 0.395, z)); for (const s of [-1, 1]) F.add(put(rbox(BAY - 0.04, 0.16, 0.16, 0.02, std(0x7a5f3c, { roughness: 0.9 })), 0, 0.5, s * 1.68));
+  const mk = (o) => bake(o).map(({ mat, geo }) => { const m = new THREE.InstancedMesh(geo, mat, n); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; g.add(m); return m; }), A = mk(T), B = mk(F);
+  // drop(i): height above the final place, used while a bay is being put together
+  return { g, set({ front = 29, count = 19, nose = 0, y = 0.3, drop = null, lift = 0.055 } = {}) { for (let i = 0; i < n; i++) { const on = i < count, up = Math.max(0, nose - i); O.position.set(front - (i + 0.5) * BAY, y + up * up * lift * 0.5 + (drop ? drop(i) : 0), 0); O.rotation.z = up * lift * 0.33; O.scale.setScalar(on ? 1 : 0.0001); O.updateMatrix(); for (const m of A) m.setMatrixAt(i, O.matrix); O.scale.setScalar(on && i >= nose ? 1 : 0.0001); O.updateMatrix(); for (const m of B) m.setMatrixAt(i, O.matrix); } for (const m of [...A, ...B]) m.instanceMatrix.needsUpdate = true; } };
+}
+// rollers under one truss side. set(turn)
+export function makeRoller() { const g = new THREE.Group(), a = metal(0xa8adb2, 0.3), y = physical(0xd89a1c, { roughness: 0.5 }), W = []; for (const x of [-0.24, 0.24]) { const w = new THREE.Group(); w.add(disc(0.1, 0.62, a, 'z')); for (const z of [-0.3, 0.3]) w.add(put(disc(0.14, 0.035, a, 'z'), 0, 0, z)); w.add(put(rbox(0.03, 0.12, 0.63, 0.005, std(0x5a5e62)), 0.05, 0, 0)); w.position.set(x, 0.2, 0); g.add(w); W.push(w); } for (const z of [-0.36, 0.36]) g.add(put(rbox(0.78, 0.17, 0.05, 0.02, y), 0, 0.17, z)); g.add(put(rbox(1.0, 0.08, 0.95, 0.02, std(0x6e5434, { roughness: 0.95 })), 0, 0.03, 0)); return { g, set(d) { W.forEach((w) => { w.rotation.z = -d / 0.1; }); } }; }
+// ---------- army truck, 7.6 m, nose to +x. load: 'steel' | 'cover' | 'empty'
+export function armyTruck({ load = 'steel', col = 0x5a6540 } = {}) {
+  const g = new THREE.Group(), pt = physical(col, { roughness: 0.5, clearcoat: 0.3 }), dk = std(0x1b1d1f, { roughness: 0.75 }), gl = new THREE.MeshPhysicalMaterial({ color: 0x162026, roughness: 0.06, clearcoat: 1 }), rm = std(0x4c5540, { roughness: 0.6, metalness: 0.3 }), lm = glowing(0xfff0cc, 0.8), tl = glowing(0xc01408, 0.8), W = 2.36;
+  const cb = plate([[2.0, 0.95], [2.0, 2.72], [2.12, 2.82], [3.55, 2.8], [3.72, 2.68], [3.92, 1.78], [3.95, 0.95]], W, pt, { bevel: 0.05 }); g.add(cb); const ws = put(rbox(0.03, 0.78, W - 0.34, 0.02, gl), 3.84, 2.22, 0); ws.rotation.z = 0.2; g.add(ws, put(rbox(0.05, 0.82, 0.05, 0.01, pt), 3.86, 2.22, 0)); g.children[2].rotation.z = 0.2; for (const s of [-1, 1]) { g.add(put(rbox(0.95, 0.72, 0.03, 0.03, gl), 3.0, 2.2, s * (W / 2 + 0.006)), put(rbox(0.012, 1.7, 0.012, 0.003, dk), 2.36, 1.8, s * (W / 2 + 0.004)), put(rbox(0.012, 1.5, 0.012, 0.003, dk), 3.56, 1.6, s * (W / 2 + 0.004)), put(rbox(0.16, 0.03, 0.03, 0.01, dk), 2.52, 1.62, s * (W / 2 + 0.02)), put(rbox(0.12, 0.42, 0.2, 0.04, dk), 3.82, 2.2, s * (W / 2 + 0.24)), rod([3.7, 2.5, s * W / 2], [3.82, 2.36, s * (W / 2 + 0.2)], 0.014, dk), put(disc(0.12, 0.06, lm, 'x'), 3.98, 1.2, s * 0.86), put(rbox(0.04, 0.12, 0.2, 0.02, tl), -3.78, 0.95, s * 0.95), put(rbox(0.9, 0.08, 0.44, 0.03, pt), 3.0, 1.02, s * (W / 2 - 0.12))); }
+  g.add(put(rbox(0.05, 0.42, 1.3, 0.02, dk), 3.97, 1.45, 0), put(rbox(0.18, 0.26, W, 0.05, pt), 4.02, 0.86, 0), put(rbox(0.04, 0.14, 0.62, 0.01, std(0x101010)), 4.12, 0.86, 0), put(rbox(7.3, 0.24, 0.95, 0.03, dk), 0, 0.86, 0), put(rbox(5.7, 0.12, W, 0.02, rm), -0.95, 1.16, 0)); for (const x of [2.9, -1.35, -2.65]) for (const s of [-1, 1]) { const w = wheel(0.52, 0.32, rm); w.position.set(x, 0.52, s * 0.96); g.add(w); }
+  for (const s of [-1, 1]) { g.add(put(rbox(5.7, 0.5, 0.05, 0.01, pt), -0.95, 1.46, s * (W / 2 - 0.02))); for (let i = 0; i < 6; i++) g.add(put(rbox(0.07, 0.56, 0.08, 0.01, pt), -3.6 + i * 1.08, 1.46, s * (W / 2 + 0.01))); } g.add(put(rbox(0.05, 0.5, W - 0.06, 0.01, pt), -3.78, 1.46, 0), put(rbox(0.06, 1.2, W - 0.1, 0.02, pt), 1.86, 1.8, 0));
+  if (load === 'steel') { for (let i = 0; i < 7; i++) g.add(put(panel(), -2.15, 1.24, -0.92 + i * 0.3)); for (let i = 0; i < 6; i++) g.add(put(panel(), 0.55, 1.24, -0.8 + i * 0.32)); for (const x of [-2.9, -0.6, 1.1]) g.add(rod([x, 1.4, -1.2], [x, 2.74, -0.98], 0.012, dk), rod([x, 2.74, -0.98], [x, 2.74, 0.98], 0.012, dk), rod([x, 2.74, 0.98], [x, 1.4, 1.2], 0.012, dk)); }
+  if (load === 'cover') { const cv = pbr('cotton_jersey', [5, 3]); cv.map = null; cv.color.set(0x4a5434); const s = [[-1.2, 0], [-1.2, 1.15], [-1.0, 1.52], [-0.5, 1.68], [0.5, 1.68], [1.0, 1.52], [1.2, 1.15], [1.2, 0]], q = plate(s, 5.6, cv, { bevel: 0.02 }); q.rotation.y = PI / 2; q.position.set(-0.95, 1.62, 0); g.add(q); }
+  return g;
+}
+// ---------- tower of floodlights. set(k)
+export function makeTower(h = 6) { const g = new THREE.Group(), y = std(0xd8a21e, { roughness: 0.5 }), dk = std(0x202326), gm = glowing(0xfff4dc, 0), S = []; g.add(put(rbox(1.5, 0.8, 0.9, 0.05, y), 0, 0.55, 0), rod([0, 0.9, 0], [0, h, 0], 0.06, dk), rod([-0.8, h, 0], [0.8, h, 0], 0.04, dk)); for (const x of [-0.6, -0.2, 0.2, 0.6]) { g.add(put(rbox(0.36, 0.3, 0.14, 0.03, dk), x, h + 0.05, 0.05), put(rbox(0.3, 0.24, 0.02, 0.01, gm), x, h + 0.05, 0.13)); const q = glowSprite(0xffeccc); q.position.set(x, h + 0.05, 0.25); q.scale.setScalar(1.5); g.add(q); S.push(q); } return { g, set(k) { gm.emissiveIntensity = 5 * k; S.forEach((q) => { q.visible = k > 0.02; q.material.opacity = 0.5 * k; }); } }; }
+void clamp; void lerp; void canvasTex; void V;

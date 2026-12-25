@@ -1,0 +1,135 @@
+HOW TO USE THIS FILE (2 steps)
+
+1. On the new laptop, open Claude Code.
+2. Copy everything below the line and paste it as one message.
+
+You will be asked for 2 things:
+- GitHub sign-in: a browser window opens. Sign in as tharunkarnekota.
+- ElevenLabs API key: a Notepad window opens. Paste the key there, never in the chat.
+
+After it finishes, close Claude Code and open it again in D:\YTvideos3D.
+
+======================== COPY FROM HERE ========================
+
+Set up this Windows laptop so I can make videos for my YouTube channel Next Em Jarugutundi 3D exactly like on my old laptop. Do all the steps yourself with your tools, in this order. After each step tell me in one short line what is done.
+
+RULES
+- Before installing anything, check if it is already there. Skip what works. Do not remove or downgrade anything.
+- If a file or folder already exists in a place you need to write to, look at it first. Never overwrite my changes without asking me.
+- Never print, log or commit my API key. Never ask me to paste it in the chat.
+- Do not spend ElevenLabs credits, do not push to GitHub and do not upload anything during this setup.
+- If a step fails, read the error, fix it, then go on. At the end tell me honestly what did not work.
+- After winget installs a program, the current terminal may not find it. Reload PATH from the registry, or use the full path.
+- Long downloads: run them in the background, and keep the laptop awake until all is finished.
+
+PATHS
+Use the same paths as the old laptop, because some scripts have them written inside:
+- D:\YTvideos3D = this channel's project
+- D:\NextEmJarguthundi3D\3d-channel = the 3D engine that the project reads
+- D:\Youtube channel = my other YouTube project (only for Step 8)
+If this laptop has no D: drive, stop and ask me. If I say to use C:, change the fixed paths in these 5 files: tools\render.mjs, tools\cover.mjs, tools\look.sh, Heroes\_work\shot.mjs, Heroes\_work\fetch.py.
+
+STEP 1. BASIC PROGRAMS
+Install the missing ones with winget (use: winget install --id <ID> -e --accept-source-agreements --accept-package-agreements):
+- Git.Git
+- GitHub.GitLFS
+- OpenJS.NodeJS.24
+- Python.Python.3.14
+- Gyan.FFmpeg
+- Google.Chrome
+- astral-sh.uv
+- Anthropic.ClaudeCode (only if the "claude" command is not found; it is needed in Step 5)
+Then run "git lfs install". Check: git, git lfs, node (24 or newer), python (3.14), ffmpeg, uv and claude all print a version.
+
+STEP 2. GET THE PROJECT
+If D:\YTvideos3D is not there:
+  git clone https://github.com/tharunkarnekota/buildThings D:\YTvideos3D
+The repo is private, so a GitHub sign-in window will open for me. The download is about 2 GB.
+If it is already there, run "git pull" and "git lfs pull" in it.
+Check: videos\002-cycle-borewell\cycle_borewell.mp4 is about 480 MB. If it is under 1 KB, run "git lfs pull".
+The folder D:\YTvideos3D\setup has everything that cannot be downloaded from the internet: engine, my skills, my notes, my scripts.
+
+STEP 3. THE 3D ENGINE
+a. If D:\NextEmJarguthundi3D\3d-channel is not there, copy the full contents of D:\YTvideos3D\setup\engine into it.
+   If it is already there, copy only the files that are missing. Also compare lib3d\studio\run.js and lib3d\studio\assets.json with the copies in setup\engine. If they differ, use the setup\engine ones and keep a backup of the old ones.
+b. In D:\NextEmJarguthundi3D\3d-channel run:
+   npm ci
+   python -m venv .venv          (use Python 3.14)
+   .venv\Scripts\python.exe -m pip install numpy==2.5.5 pillow==13.0.0 scipy==1.18.1
+   .venv\Scripts\python.exe tools\cc_assets.py
+   The last command downloads free 3D models and textures, about 1.3 GB. It is finished when it prints "all assets ready".
+After this step treat D:\NextEmJarguthundi3D as read only.
+
+STEP 4. PYTHON PACKAGES AND SOUND TOOLS
+a. For the main Python 3.14 (needed for sound checks, Word files and speech to text):
+   python -m pip install numpy scipy torch transformers librosa soundfile onnxruntime requests python-docx openai-whisper yt-dlp
+b. The Earshot command:
+   uv tool install --python 3.12 "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot"
+   uv tool update-shell
+Check: "earshot --version" works.
+
+STEP 5. CLAUDE PLUGINS
+Run in a terminal. Skip the ones that "claude plugin list" already shows.
+   claude plugin marketplace add anthropics/claude-plugins-official
+   claude plugin marketplace add JuliusBrussee/caveman
+   claude plugin marketplace add obra/superpowers-marketplace
+   claude plugin marketplace add lemomo-ai/lemo-opuscar
+   claude plugin marketplace add utillayer/youtube-agent-skill
+   claude plugin marketplace add Leonxlnx/earshot
+   claude plugin marketplace add Moh4696/cinematic-skill
+   claude plugin install frontend-design@claude-plugins-official
+   claude plugin install caveman@caveman
+   claude plugin install superpowers@superpowers-marketplace
+   claude plugin install lemo-opuscar@lemolab
+   claude plugin install youtube-agent-skill@utillayer
+   claude plugin install earshot@earshot
+   claude plugin install cinematic-skill@cinematic-skill
+
+STEP 6. MY SKILLS AND NOTES
+a. Copy each folder inside D:\YTvideos3D\setup\skills to %USERPROFILE%\.claude\skills\ :
+   tkk-pinpoint-answers, tkk-run-steps, tk-video-visual-styles, tk-parallel-task-orchestrator, yt-token-audit, find-skills
+   If this laptop has tk-pinpoint-answers or tk-run-steps (older names of the same skills), keep them and tell me.
+b. Copy all .md files from D:\YTvideos3D\setup\claude-memory to %USERPROFILE%\.claude\projects\d--YTvideos3D\memory\ (create the folder if needed). These notes hold my locked voice, music, hero Arun, cover style and 7-step process. If notes already exist there, merge them, do not replace them.
+c. In the copied earshot-listening-setup.md, change C:/Users/tharu to this laptop's user folder.
+
+STEP 7. MY API KEY
+If D:\YTvideos3D\.env is not there, create it with this one line, then open it in Notepad for me:
+   ELEVENLABS_API_KEY=
+I will paste the key after the = sign and save. Wait until I say it is done. Check only that the value is not empty. Do not show it.
+Check that "git check-ignore .env" prints .env, so it can never go to GitHub.
+
+STEP 8. TOOLS OF MY OTHER YOUTUBE PROJECT (pipeline folder)
+The 3D videos of this channel do not need this step. If something here fails, go on and tell me at the end.
+a. Copy D:\YTvideos3D\setup\other-project\pipeline to "D:\Youtube channel\pipeline".
+   Copy the folders inside D:\YTvideos3D\setup\other-project\skills to "D:\Youtube channel\.claude\skills\". Do not put these 4 skills (yt-script, yt-metadata, yt-shorts-cutter, yt-market-research) in %USERPROFILE%\.claude\skills: they are written for the other channel.
+b. In "D:\Youtube channel\pipeline":
+   Kokoro voice:
+     python -m venv .venv
+     .venv\Scripts\python.exe -m pip install kokoro-onnx==0.4.7 soundfile==0.14.0
+     Create the folder "models" and download these 2 files into it:
+     https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx      (325 MB)
+     https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin       (28 MB)
+   HyperFrames: run "npm ci" in the folder hyperframes
+   Remotion: run "npm ci" in the folder video
+   Playwright recorder: run "npm ci", then "npx playwright install chromium", in the folder recorder
+   Cinematic Python: uv venv --python 3.12 cinematic\.venv
+     uv pip install --python cinematic\.venv\Scripts\python.exe skia-python numpy pillow scipy
+c. Lemo-Opuscar library: with Git Bash, run setup.sh from the installed lemo-opuscar plugin (find it under %USERPROFILE%\.claude\plugins, in skills\lemo-opuscar\scripts):
+     sh setup.sh
+     sh setup.sh deps
+   It creates %USERPROFILE%\lemo-opuscar.
+
+STEP 9. FINAL TEST
+Run these from D:\YTvideos3D and look at the results yourself:
+a. node tools/render.mjs videos/002-cycle-borewell --thumb "%TEMP%\test_thumb.jpg"
+   It must print "thumb done". Open the picture and compare it with videos\002-cycle-borewell\thumb.jpg. They must look the same.
+   Also tell me the GPU name it prints. If it warns "no GPU", rendering will be very slow.
+b. earshot make "a soft wooden knock" -o "%TEMP%\knock.wav"
+   It must say "clean".
+c. ffprobe on the 3 final videos: 002 is 2:02, 003 is 2:13, 004 is 2:17.
+d. "git status" must show no changed files and no .env.
+
+AT THE END
+Show me one table: each item, OK or FAILED, and the reason if it failed. Then tell me to restart Claude Code in D:\YTvideos3D, so the plugins, skills and notes load. After the restart, before making any video, read REFERENCE_VIDEO_STYLE_GUIDE.md and SOUND_LOCK.md.
+
+======================== COPY UP TO HERE ========================
