@@ -13,3 +13,5 @@ On 2026-12-24 the user picked "Maddy - Natural Telugu Narrative" and locked it f
 
 **Why:** The user listened to 12 Telugu voices reading the same script and liked this one.
 **How to apply:** Use it for step 4 of [[video-7-step-process]] without asking again. The lock is for "a few videos", so change it only when the user says so.
+
+2026-12-25: the next few new videos use [[channel-voice-george]] instead.

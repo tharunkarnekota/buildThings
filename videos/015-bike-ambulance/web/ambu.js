@@ -1,0 +1,27 @@
+// The bike that becomes an ambulance: bike, side bed with its own wheel, first-aid box, oxygen, tying cloth. Local +X is the front, the bed is on the left (-Z).
+import { THREE, clamp, lerp, mesh, std } from '/lib3d/studio/lib.js';
+import { V, put, rbox, physical, metal } from '/lib3d/studio/look.js';
+import { rod, disc, tube, turned } from '/lib3d/studio/shape.js';
+import { model } from '/lib3d/studio/load.js';
+import { canvasTex } from '/lib3d/studio/kit.js';
+import { makeBike } from '/lib3d/studio/bike.js';
+import { board, dynTube, TAU } from '/engine/parts.js';
+export const BED = { x: -0.15, y: 0.46, z: -0.76, L: 1.9, W: 0.56 }, WR = 0.235;
+const cross = (s) => { const g = new THREE.Group(), m = physical(0xd8201a, { roughness: 0.4 }); g.add(rbox(s, s * 0.32, 0.012, 0.003, m), rbox(s * 0.32, s, 0.012, 0.003, m)); return g; };
+function sideBed() { const g = new THREE.Group(), st = physical(0xf4f6f8, { roughness: 0.35 }), { L, W } = BED, H = L / 2, Z = W / 2; for (const z of [-Z, Z]) g.add(tube([[-H, 0.02, z], [H - 0.12, 0.02, z], [H, 0.1, z]], 0.02, st), rod([-H, 0.24, z], [H - 0.35, 0.24, z], 0.014, st)); for (const x of [-H, -0.45, 0.1, H - 0.35]) for (const z of [-Z, Z]) g.add(rod([x, 0.02, z], [x, 0.24, z], 0.012, st)); for (const x of [-H, -0.5, 0, 0.5, H - 0.1]) g.add(rod([x, 0.02, -Z], [x, 0.02, Z], 0.014, st)); g.add(rod([-H, 0.24, -Z], [-H, 0.24, Z], 0.014, st));
+  g.add(put(rbox(L - 0.06, 0.07, W - 0.05, 0.03, physical(0x2f7fd0, { roughness: 0.7, clearcoat: 0.1 })), 0, 0.06, 0), put(rbox(0.3, 0.07, 0.42, 0.035, std(0xffffff, { roughness: 0.9 })), -H + 0.22, 0.125, 0)); const c = cross(0.16); c.position.set(0.3, 0.135, -Z - 0.016); const pl = put(rbox(0.6, 0.2, 0.012, 0.004, std(0xffffff)), 0.3, 0.135, -Z - 0.006); g.add(pl, c); return g; }
+function arms() { const g = new THREE.Group(), y = metal(0x59616a, 0.4); for (const x of [-0.42, 0.28]) g.add(rod([x, BED.y, BED.z + BED.W / 2], [x + (x > 0 ? -0.05 : 0.08), 0.42, -0.1], 0.02, y), rod([x, BED.y, BED.z + BED.W / 2], [x, 0.66, -0.1], 0.014, y)); return g; }
+export function oxygen() { const g = new THREE.Group(), bk = physical(0x17191c, { roughness: 0.35 }), wh = physical(0xffffff, { roughness: 0.35 }), br = metal(0xc8a050, 0.3); g.add(turned([[0.001, 0], [0.07, 0], [0.075, 0.02], [0.075, 0.46]], bk), turned([[0.075, 0.46], [0.072, 0.52], [0.05, 0.57], [0.024, 0.59], [0.001, 0.592]], wh), put(disc(0.018, 0.07, br, 'y'), 0, 0.62, 0), put(disc(0.034, 0.02, wh, 'x'), 0.05, 0.64, 0), put(disc(0.036, 0.012, metal(0xd0d6da, 0.3), 'y'), 0, 0.665, 0)); const t = canvasTex(256, 128, (c) => { c.fillStyle = '#ffffff'; c.fillRect(0, 0, 256, 128); c.fillStyle = '#14314a'; c.font = '900 92px Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('O2', 128, 68); }); const l = mesh(new THREE.CylinderGeometry(0.0762, 0.0762, 0.12, 40, 1, true, -0.8, 1.6), new THREE.MeshStandardMaterial({ map: t, roughness: 0.5 })); l.position.y = 0.3; g.add(l); return g; }
+// set({ run, pitch, roll, bed 0..1 slid in from the left, wheel 0..1 rises from below, box, o2 })
+export function ambu() {
+  const g = new THREE.Group(), I = new THREE.Group(), B = makeBike({ color: 0x1f4fb0 }); B.onStand(0); g.add(I); I.add(B.g); B.stand.visible = false; const S = new THREE.Group(), bed = sideBed(), ar = arms(); bed.position.set(BED.x, BED.y, BED.z); S.add(bed, ar); I.add(S);
+  const W = new THREE.Group(), w = B.rear.clone(); w.position.set(0, 0, 0); w.scale.setScalar(WR / 0.305); W.add(w, rod([0, 0, 0], [0, 0, 0.3], 0.016, metal(0x59616a, 0.4)), rod([0, 0, 0.09], [0.0, BED.y - WR, 0.12], 0.016, metal(0x59616a, 0.4)), tube([[-0.26, 0.05, 0], [-0.17, 0.2, 0], [0, 0.265, 0], [0.17, 0.2, 0], [0.26, 0.05, 0]], 0.02, physical(0xf4f6f8))); I.add(W);
+  const box = model('medical_box', { height: 0.125 }); box.scale.multiplyScalar(0.8); box.position.set(-0.78, 0.87, 0); I.add(box); const o2 = oxygen(); I.add(o2); o2.position.set(0.55, 0.36, -0.62); o2.rotation.z = 0.0;
+  g.B = B; g.I = I; g.box = box; g.o2 = o2; g.bed = bed;
+  g.set = ({ run = 0, pitch = 0, roll = 0, bed: k = 0, wheel: q = 0, box: b = 0, o2: o = 0, park = false } = {}) => { B.spin(run); w.rotation.z = -run / WR; I.rotation.set(roll, 0, pitch); S.visible = k > 0.01; S.position.set(0, 0, -1.5 * (1 - k)); W.visible = q > 0.01; W.position.set(BED.x - 0.12, WR - 0.7 * (1 - q), BED.z - BED.W / 2 - 0.1); box.visible = b > 0.01; box.position.y = 0.87 + 0.5 * (1 - b); o2.visible = o > 0.01; o2.position.y = 0.4 + 0.5 * (1 - o); B.stand.visible = park; B.onStand(park ? 1 : 0); return g; };
+  g.rotation.y = Math.PI; g.set(); return g;
+}
+// cloth that goes round two bodies: set(center, a, b, k 0..1)
+export function sash(col = 0xf07a18) { const T = dynTube(0.05, std(col, { roughness: 0.95 }), 200, 12); T.o.visible = false; return { o: T.o, set(c, a, b, k = 1, n = 3, dy = 0.075) { T.o.visible = k > 0.02; if (T.o.visible) T.set((u) => { const q = u * k * n * TAU + 0.6; return V(c[0] + a * Math.cos(q), c[1] - n * dy / 2 + dy * u * k * n + 0.02 * Math.sin(q), c[2] + b * Math.sin(q)); }, () => 0.044, 0.4); }, hang(a, b, sag) { T.o.visible = true; const A = V(...a), C = V(...b); T.set((u) => { const p = A.clone().lerp(C, u); p.y -= sag * 4 * u * (1 - u); return p; }, () => 0.06, 0.3); } }; }
+export const kmBoard = () => { const g = new THREE.Group(); g.add(put(rbox(0.07, 1.5, 0.07, 0.01, std(0xe8e8e4)), 0, 0.75, 0), put(board([['HOSPITAL', 0.34], ['45 km', 0.42, '#ffd23f']], { w: 1.15, h: 0.62, bg: '#0f7a3c', edge: '#ffffff' }), 0, 1.6, 0.04)); return g; };
+export { clamp, lerp };

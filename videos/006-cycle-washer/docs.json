@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-25",
+ "name": "build a washing machine from a cycle",
+ "file": "cycle_washer.mp4",
+ "cover": "CYCLE WASHES CLOTHES?",
+ "frame": "1:47",
+ "title_en": "Can an Old Cycle Wash Your Clothes Without Electricity?",
+ "title_te": "పాత సైకిల్‌తో వాషింగ్ మెషిన్... కరెంట్ లేకుండా ఉతుకుతుందా?",
+ "hook": "a heap of dirty clothes and no current; can the old cycle wash them?",
+ "desc_te": "పాత సైకిల్‌తో వాషింగ్ మెషిన్ తయారు చేయొచ్చా? పెడల్ తొక్కితే బట్టలు ఎలా శుభ్రం అవుతాయో, నీరు ఎలా బయటికి పోతుందో 3Dలో చూడండి.",
+ "desc_rom": "Cycle washing machine ela pani chestundi? Telugu 3D explainer.",
+ "bullets": [
+  "బట్టలు పైకి లేచి నీళ్ళలో పడితేనే మురికి ఎందుకు వదులుతుంది",
+  "ఉతకడానికి పెద్ద పళ్ళ చక్రం, నీరు పిండడానికి చిన్న పళ్ళ చక్రం ఎందుకు",
+  "పెట్టె ఊగిపోతే ఏం చేయాలి"
+ ],
+ "note": "ఒకేసారి ఎక్కువ బట్టలు వేస్తే తొక్కడం కష్టం, ఇనుప వలకి తుప్పు పట్టవచ్చు. తిరిగే చక్రాలు, గొలుసు దగ్గర చేతులు పెట్టకండి.",
+ "sources": "National Innovation Foundation (pedal operated washing machine, Remya Jose), The Better India, MIT News (bicilavadora)",
+ "hashtags": "#telugu #3danimation #cyclewashingmachine",
+ "tags": "cycle washing machine, pedal washing machine, సైకిల్ వాషింగ్ మెషిన్, pedal operated washing machine, remya jose, current lekunda washing machine, washing machine without electricity, old cycle ideas, kerala innovation, telugu 3d animation, telugu science, how it works telugu, next em jarugutundi",
+ "facts": [
+  [
+   "Cycle on a stand, box with a drum of iron net behind it, turned by the pedals",
+   "nif, nif_pdf"
+  ],
+  [
+   "Clothes soak in soap water for about 10 minutes, then 3 to 4 minutes of pedalling",
+   "nif_pdf"
+  ],
+  [
+   "Dirty water let out, fresh water, pedal again; then empty and pedal fast to spin, about 80% dry",
+   "nif_pdf"
+  ],
+  [
+   "Slow gear for washing, fast gear for spinning",
+   "mit (bicilavadora)"
+  ],
+  [
+   "A drum that is too full is hard to turn; bare steel rusts",
+   "mit"
+  ],
+  [
+   "Remya Jose, Kerala, made the design at 14; father had it made in a workshop from her drawings; national student award",
+   "nif, betterindia"
+  ],
+  [
+   "Clothes on one side of a spinning drum make the machine shake",
+   "general washing machine knowledge"
+  ]
+ ],
+ "careful": [
+  "Two gears come from the MIT machine, not from Remya's. The film shows our own machine.",
+  "Shaking and rearranging is general knowledge, not from these pages.",
+  "Remya Jose: name card only, no face. Family illness in the articles is left out."
+ ],
+ "beats": [
+  [
+   "Hook",
+   "Heap of clothes, no current, old cycle",
+   "",
+   ""
+  ],
+  [
+   "Fail (funny)",
+   "Clothes tied on the wheel, soap flies over the yard",
+   "",
+   ""
+  ],
+  [
+   "Fix 1 not enough",
+   "Stand, water box, turning rod; clothes only float",
+   "stand, box",
+   "1"
+  ],
+  [
+   "Reason and fix",
+   "Iron-net drum lifts the clothes and drops them in soap water",
+   "net drum",
+   "1"
+  ],
+  [
+   "Problem: stains",
+   "Clock 10 minutes soak, 3 to 4 minutes pedal",
+   "",
+   "2"
+  ],
+  [
+   "Problem: heavy",
+   "Pedal stuck; big toothed wheel on the drum",
+   "big sprocket",
+   "4"
+  ],
+  [
+   "Problem: black water",
+   "Tap drains dirty water, fresh water in",
+   "tap",
+   "3"
+  ],
+  [
+   "Problem: dripping",
+   "Water out, small toothed wheel, fast spin",
+   "small sprocket",
+   "3, 4"
+  ],
+  [
+   "Sudden trouble",
+   "Box shakes; clothes spread evenly",
+   "",
+   "7"
+  ],
+  [
+   "Hero moment",
+   "Lid up, clean shirt, about 80% dry",
+   "",
+   "3"
+  ],
+  [
+   "Honest limit",
+   "Too many clothes, rust",
+   "",
+   "5"
+  ],
+  [
+   "Before / after",
+   "Old cycle, then the washing machine at work",
+   "",
+   ""
+  ],
+  [
+   "Real person",
+   "Remya Jose, Kerala: drawing, workshop, national award. Name card only",
+   "",
+   "6"
+  ]
+ ]
+}

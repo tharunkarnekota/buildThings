@@ -1,3 +1,4 @@
+- [Next videos voice: George](channel-voice-george.md) — use for new videos after 004; ID, settings, what to change first
 - [Channel voice: Maddy](channel-voice-maddy.md) — locked ElevenLabs Telugu voice, ID and model
 - [7-step video process](video-7-step-process.md) — user's fixed order from research to upload text
 - [YouTube channel](youtube-channel.md) — correct handle, niche, what gets views
@@ -11,3 +12,11 @@
 - [Keep laptop awake](keep-laptop-awake.md) — start keep-awake first in every job, stop it at the end
 - [Cover and titles](cover-and-titles.md) — short bold English words on covers; every title in English and Telugu
 - [GitHub and new laptop](github-and-new-laptop.md) — private repo buildThings, LFS, setup folder, install prompt
+- [Claude limit reset](claude-limit-reset.md) — limit ends: wait for reset time, then continue alone; set wake-ups at job start
+- [Ten stories job](ten-stories-job.md) — videos 005 to 014 done, user likes them; batch rule: 1 hour cooling break after every 3
+- [Stories 2 job](stories-2-list.md) — videos 015 to 024 all done 2026-12-26; waiting for user feedback
+- [Closed-lip smile](closed-lip-smile.md) — Arun never shows teeth when he smiles; already fixed in hero.js
+- [Labels: nouns only](labels-nouns-only.md) — from 025: no top text that repeats the voice; only part names
+- [Laptop disk warning](laptop-disk-warning.md) — bad blocks and C corruption seen 2026-12; ask about backup, compare every copy
+- [Mistakes and fixes](mistakes-and-fixes.md) — read `mistakesAndFixes.md` before every video; add each new mistake
+- [Stories 3 army list](stories-3-army-list.md) — ten Indian Army stories, no Arun, patriotic; waiting for user to pick

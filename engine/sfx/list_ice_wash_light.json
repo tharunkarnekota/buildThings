@@ -1,0 +1,30 @@
+{
+"drill": [
+"cordless hand drill making a hole in thin sheet metal, close, short burst",
+2.0
+],
+"drum_wash": [
+"wet clothes tumbling inside a hand turned washing drum, soft water sloshing, close, steady",
+5.0
+],
+"shake": [
+"metal box rattling and shaking hard, unbalanced spinning drum, close",
+3.0
+],
+"spray": [
+"fine water spray hissing softly from a small nozzle outdoors",
+4.0
+],
+"freeze": [
+"ice crystals forming, soft crackling and frosty shimmer, close",
+2.0
+],
+"shovel": [
+"shovel digging into dry soil once, close",
+1.2
+],
+"valve_turn": [
+"old metal valve wheel turned by hand, short squeak",
+1.2
+]
+}

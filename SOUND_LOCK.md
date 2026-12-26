@@ -11,7 +11,7 @@ Use in every video.
 | Final loudness | -14 LUFS, peak below -1.5 dB |
 | Not allowed | Outdoor or insect background loops, fast tunes |
 
-Last line: మీకు ఈ ఇన్ఫర్మేషన్ నచ్చినట్టయితే, లైక్, షేర్, సబ్‌స్క్రైబ్ చేయండి!
+From video 005 on, the end has two parts: (1) one easy question about the topic that makes people comment, ending "కామెంట్ చేయండి"; (2) the fixed closing line: ఇలా నెక్స్ట్ ఏం జరుగుతుందో తెలుసుకోవాలి అనుకుంటే, లైక్, షేర్, సబ్‌స్క్రైబ్ చేయండి! (videos 002 to 004 keep the older line)
 
 Commands (run from `D:\YTvideos3D`, with `D:\NextEmJarguthundi3D\3d-channel\.venv\Scripts\python.exe`):
 

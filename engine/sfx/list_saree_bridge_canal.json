@@ -1,0 +1,9 @@
+{"motor_hum": ["small electric motor with a rubber belt running steadily, workshop, close", 4.0],
+"loom": ["traditional wooden handloom weaving, wooden clack of the batten and shuttle, close", 4.0],
+"thread_snap": ["a tight thread snaps, short dry twang", 1.0],
+"gear_tick": ["one single metal ratchet gear click, close and crisp", 0.6],
+"river": ["wide flooded river flowing fast, steady strong water, no birds", 5.0],
+"splash_big": ["a person steps into deep water, one big splash", 1.5],
+"steps_wood": ["footsteps walking on wooden planks of a hanging bridge, slow", 4.0],
+"waterwheel": ["wooden water wheel turning, water pouring from buckets, gentle creak", 5.0],
+"dynamo": ["small dynamo spinning up quickly to a steady whine, soft", 3.0]}

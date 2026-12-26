@@ -1,0 +1,25 @@
+import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "tools"))
+from cuekit import *; K = Cues(__file__); a, w, P = K.a, K.w, K.P
+def climb(t, L, rate=1.6, db=-2):
+    n = 0
+    while n/rate < L-.3: a('clank', t+(n+.8)/rate, db-4); a('rope_creak', t+(n+.2)/rate, db-6, .45, .05, .15); n += 1
+a('whoosh', 0.2, -6); a('wind', 0.1, -8, 4.0, .3, .5); a('pop', w(1,'komma')-.05, -5); a('low_hit', w(1,'ledu'), -5); a('clank', w(1,'rendu')+.05, -3); a('pop', w(1,'rendu')+.1, -5); a('ding', w(1,'nadavagalara'), -7)
+for k in range(5): a('sand', P(2)+.2+.62*k, -5, .5, .05, .2)
+a('strain', w(2,'konchem')+.2, -4, 1.4, .1, .2); a('pop', w(2,'chethulu'), -5); a('fall', w(2,'kaallu')+.05, -3); a('low_hit', w(2,'kaallu')+.95, 1); a('puff' if False else 'sand', w(2,'kaallu')+1.0, -2, .8, .02, .3); a('sad', w(2,'paddaru')+.2, -8)
+a('strain', w(3,'baruvantha')-.1, -4, 1.4, .1, .3); a('low_hit', w(3,'baruvantha'), -4); a('pop', w(3,'chethule'), -5); a('rope_creak', w(3,'anduke')+.3, -2, 1.2, .1, .3); a('pop', w(3,'ukku'), -5); a('clank', w(3,'inupa'), -2); a('pop', w(3,'inupa')+.1, -5); a('pop', w(3,'pedal'), -5)
+a('clank', P(4)+.7, -1); a('rope_creak', w(4,'thaaduni')-.2, -1, 1.3, .05, .3); a('pop', w(4,'baruve')-.1, -5); a('squeak', w(4,'rubber')+.3, -6, .7, .05, .2); a('low_hit', w(4,'nokkuthundi')-.2, -4); a('pop', w(4,'rubber')+.2, -5)
+for k in range(3): a('clank', w(4,'entha')+.2+.5*k, -5)
+a('ding', w(4,'gatti'), -3); a('pop', w(4,'gatti')-.1, -5)
+a('whoosh', P(5), -8); a('pop', P(5)+.2, -5); a('squeak', w(5,'kaalu'), -6, .6, .05, .2); a('fall', w(5,'padipotharu')-.1, -4); a('low_hit', w(5,'padipotharu')+.3, -2); a('pop', w(5,'padipotharu')-.1, -5); a('clank', w(5,'anduke')+.9, 0); a('pop', w(5,'rendo',1), -5); a('ding', w(5,'rendo',1)+.1, -5)
+a('rope_creak', w(6,'eththagane')-.2, -3, .8, .05, .2); a('clank', w(6,'vadulaindi')-.1, -4); a('pop', w(6,'vadulaindi')-.15, -5); a('whoosh', w(6,'jaripi')-.5, -6); a('clank', w(6,'thokkaru'), 0); a('ding', w(6,'gattiga'), -4); a('pop', w(6,'gattiga')+.05, -5); climb(w(6,'kudi',1)-.05, P(7)-w(6,'kudi',1), 1.6)
+a('squeak', w(7,'jaaruthondi')-.5, 0, .8, .02, .2); a('low_hit', w(7,'jaaruthondi'), -3); a('pop', w(7,'jaaruthondi')-.2, -5); a('whoosh', w(7,'paiki')+.2, -5); a('pop', w(7,'sannaga'), -5); a('ratchet', w(7,'thaggattu')-.5, -2); a('ding', w(7,'maarchukunela'), -4); a('pop', w(7,'maarchukunela')-.2, -5)
+a('wind', P(8), -5, w(8,'anduke')-P(8), .2, .4); a('pop', w(8,'chethulu'), -5); a('low_hit', w(8,'bhayam'), -2); a('pop', w(8,'bhayam')-.1, -5); a('rope_creak', w(8,'anduke')+.4, -3, 1.0, .05, .3); a('clank', w(8,'safety'), -2); a('pop', w(8,'safety')-.1, -5)
+a('chop', w(9,'tap')-.05, 1); a('chop', w(9,'tap',1)-.05, 1); a('chop', w(9,'tap',1)+.5, -1)
+for k, d in enumerate((.4, .75, 1.1)): a('coconut_fall', w(9,'kobbari')+d-.05, -k)
+a('strain', P(10), -8, 1.2, .1, .3)
+for k in range(5): a('day' if False else 'gear_tick', P(10)+.5+.5*k, -5)
+a('pop', w(10,'naalugaidu'), -5); climb(w(10,'deenitho')-.05, P(11)-w(10,'deenitho'), 2.5, -4); a('ding', w(10,'okati'), -3); a('pop', w(10,'okati'), -5)
+a('pop', P(11)+.4, -5); a('rain', w(11,'thadisina')-.05, -7, 1.9, .1, .3); a('pop', w(11,'thadisina')+.2, -5); a('low_hit', w(11,'sikshana'), -3); a('pop', w(11,'sikshana')+.1, -5); a('low_hit', w(11,'eppudu'), -5)
+a('whoosh', P(12), -8); a('clank', P(12)+.3, -3); climb(w(12,'chettune')-.05, P(13)-w(12,'chettune'), 1.8, -3); a('ding', w(12,'maarchesayi'), -4)
+a('pop', w(13,'joseph')-.3, -5); a('pop', w(13,'andaroo')+.4, -5); a('paper', w(13,'deeniki')+.2, -4); a('pop', w(13,'america')-.1, -5); a('ding', w(13,'america'), -4); a('wind', w(13,'ippudu'), -8, 3.5, .3, .8)
+K.done()

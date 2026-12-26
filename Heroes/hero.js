@@ -13,16 +13,17 @@ export const HEROES = {
   Hero_SubbuMama: { code: 'm012', extras: ['glasses'], tache: 0.6, belly: 6.5, glasses: { color: 0x8a6a2c, square: 0.1, metal: true } },
 };
 // expressions = mixes of the model's ARKit face shapes (1 = the scan's full shape; a little over 1 reads better on a phone)
+// LOCKED by the user (2026-12-26): he smiles with closed lips. No teeth in smile, happy, laugh or effort.
 export const FACES = {
   neutral: {},
-  smile: { LipCornerPuller: 1.35, CheekRaiser: 0.6, BrowOuterUpLeft: 0.25, BrowOuterUpRight: 0.25 },
-  happy: { MouthSmile: 1, LipCornerPuller: 1.0, CheekRaiser: 0.9, BrowInnerUp: 0.25, BrowOuterUpLeft: 0.5, BrowOuterUpRight: 0.5 },
-  laugh: { MouthSmile: 1, LipCornerPuller: 1.1, CheekRaiser: 1.2, JawOpen: 0.55, EyeSquintLeft: 1, EyeSquintRight: 1, BrowOuterUpLeft: 0.7, BrowOuterUpRight: 0.7 },
+  smile: { LipCornerPuller: 0.95, MouthSmileLeft: 0.6, MouthSmileRight: 0.6, MouthPressLeft: 0.2, MouthPressRight: 0.2, CheekRaiser: 0.6, BrowOuterUpLeft: 0.25, BrowOuterUpRight: 0.25 },
+  happy: { LipCornerPuller: 1.15, MouthSmileLeft: 0.75, MouthSmileRight: 0.75, MouthPressLeft: 0.25, MouthPressRight: 0.25, CheekRaiser: 0.9, BrowInnerUp: 0.25, BrowOuterUpLeft: 0.5, BrowOuterUpRight: 0.5 },
+  laugh: { LipCornerPuller: 1.25, MouthSmileLeft: 1.0, MouthSmileRight: 1.0, MouthPressLeft: 0.3, MouthPressRight: 0.3, CheekRaiser: 1.0, EyeSquintLeft: 0.6, EyeSquintRight: 0.6, BrowInnerUp: 0.25, BrowOuterUpLeft: 0.6, BrowOuterUpRight: 0.6 },
   surprised: { JawOpen: 0.75, EyeWideLeft: 1.7, EyeWideRight: 1.7, BrowInnerUp: 1.5, BrowOuterUpLeft: 1.5, BrowOuterUpRight: 1.5, MouthFunnel: 0.4 },
   scared: { JawOpen: 0.42, EyeWideLeft: 1.7, EyeWideRight: 1.7, BrowInnerUp: 1.7, MouthStretchLeft: 1.4, MouthStretchRight: 1.4, MouthFrownLeft: 0.6, MouthFrownRight: 0.6, MouthLowerDownLeft: 0.5, MouthLowerDownRight: 0.5 },
   sad: { BrowInnerUp: 1.6, MouthFrownLeft: 1.4, MouthFrownRight: 1.4, MouthShrugLower: 0.7, EyeBlinkLeft: 0.32, EyeBlinkRight: 0.32, EyeLookDownLeft: 0.4, EyeLookDownRight: 0.4 },
   determined: { BrowDownLeft: 1.6, BrowDownRight: 1.6, EyeSquintLeft: 0.8, EyeSquintRight: 0.8, MouthPressLeft: 1, MouthPressRight: 1, NoseSneerLeft: 0.6, NoseSneerRight: 0.6 },
-  effort: { BrowDownLeft: 1.5, BrowDownRight: 1.5, EyeSquintLeft: 1.4, EyeSquintRight: 1.4, MouthStretchLeft: 1.1, MouthStretchRight: 1.1, JawOpen: 0.12, MouthUpperUpLeft: 0.9, MouthUpperUpRight: 0.9, MouthLowerDownLeft: 0.7, MouthLowerDownRight: 0.7 },
+  effort: { BrowDownLeft: 1.5, BrowDownRight: 1.5, EyeSquintLeft: 1.4, EyeSquintRight: 1.4, MouthPressLeft: 0.7, MouthPressRight: 0.7, MouthFrownLeft: 0.8, MouthFrownRight: 0.8, NoseSneerLeft: 0.7, NoseSneerRight: 0.7 },
   thinking: { BrowDownLeft: 1, BrowOuterUpRight: 1.5, MouthLeft: 0.8, MouthPucker: 0.5, EyeLookUpLeft: 0.5, EyeLookUpRight: 0.5 },
 };
 const skinOf = (root) => { let m; root.traverse((o) => { if (o.isSkinnedMesh && !o.userData.extra) m ??= o; }); return m; };

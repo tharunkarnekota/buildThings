@@ -231,7 +231,7 @@ Seen in the references:
 | Cutaway with a bright edge | The inside of a drum, tank or damper |
 | Coloured dots | Gases: red for carbon dioxide, blue for oxygen |
 | Coloured strips on the road | Comparing two amounts |
-| Small dark label | One part name or number, for 1 to 2 seconds |
+| Small dark label | One part name (a noun such as "valve" or "blood cells"), next to the part, for 1 to 2 seconds. Never the words the voice is saying |
 
 **Our rules**
 
@@ -282,7 +282,7 @@ The boat and helicopter videos use Telugu written in English letters. The motorb
 **Our rules**
 
 - Keep the before-and-after recap. It is the reward.
-- Last words of every video (channel's fixed line, about 5 seconds): మీకు ఈ ఇన్ఫర్మేషన్ నచ్చినట్టయితే, లైక్, షేర్, సబ్‌స్క్రైబ్ చేయండి! Arun holds the subscribe board; LIKE and SHARE pop on the words. Do not use a rising phone.
+- From video 005 on, the end has two parts: (1) one easy question about the topic that makes people comment, ending "కామెంట్ చేయండి"; (2) the fixed closing line: ఇలా నెక్స్ట్ ఏం జరుగుతుందో తెలుసుకోవాలి అనుకుంటే, లైక్, షేర్, సబ్‌స్క్రైబ్ చేయండి! (videos 002 to 004 keep the older line)
 - The video ends on that line (user's choice, 2026-12-25). No joke or loop scene after it.
 
 ---
@@ -342,6 +342,8 @@ YouTube can limit earnings on repetitive or copied content. Every video needs ou
 - [ ] Picture matches the spoken word
 - [ ] Hands, wheels and feet touch what they should
 - [ ] Captions match the voice, with no spelling errors
+- [ ] Labels only name parts (nouns); no label repeats the voice or the caption
+- [ ] No voice break, and every point in `mistakesAndFixes.md` checked
 - [ ] -14 LUFS, peak at or below -1.5 dBTP
 - [ ] Watched once with sound off and once on a phone
 - [ ] Ending flows into the start

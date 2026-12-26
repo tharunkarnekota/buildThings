@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-25",
+ "name": "make a small tractor from a Bullet",
+ "file": "bullet_tractor.mp4",
+ "cover": "BULLET TO TRACTOR?",
+ "frame": "1:04",
+ "title_en": "Can a Bullet Plough a Field? How a Bike Became a Small Tractor",
+ "title_te": "బుల్లెట్ బండితో పొలం దున్నగలమా? బండి ట్రాక్టర్ అయిన కథ",
+ "hook": "no bullocks, no money for a tractor; can a Bullet plough the field?",
+ "desc_te": "ఎద్దులు లేవు, ట్రాక్టర్ కొనడానికి డబ్బు లేదు. మరి ఒక పాత బుల్లెట్ బండి పొలం ఎలా దున్నింది? 3Dలో చూడండి.",
+ "desc_rom": "Bullet bandi tractor ela ayindi? Bullet Santi in Telugu 3D.",
+ "bullets": [
+  "వెనక ఒక్క చక్రం బదులు రెండు వెడల్పాటి చక్రాలు ఎందుకు",
+  "పెద్ద పళ్ళ చక్రంతో వేగం తగ్గి, బలం ఎలా పెరుగుతుంది",
+  "మొలకలు తొక్కకుండా చక్రాల దూరం ఎలా మార్చాలి"
+ ],
+ "note": "పెద్ద పళ్ళ చక్రం భాగం మేము సులువుగా వివరించిన విధానం. ఇలాంటి పని తెలిసిన మెకానిక్‌తోనే చేయించండి. మార్చిన బండిని రోడ్డు మీద నడపడానికి నియమాలు వేరుగా ఉంటాయి.",
+ "sources": "National Innovation Foundation, SRISTI, US patent 6854404 (Mansukhbhai Jagani, Bullet Santi)",
+ "hashtags": "#bullettractor #bullet #telugu #farming #farmer #invention #villageinnovation #telugufacts #3danimation #shorts",
+ "tags": "bullet tractor, bullet santi, mansukhbhai jagani, motorcycle tractor, బుల్లెట్ ట్రాక్టర్, bike plough, farmer invention, mini tractor telugu, ploughing, gujarat farmer, village innovation, telugu 3d animation, telugu science, how it works telugu, next em jarugutundi",
+ "facts": [
+  [
+   "Mansukhbhai Jagani, Gujarat, made a motorcycle based tractor in 1994 after a farmer friend asked for something in place of two bullocks",
+   "NIF and SRISTI pages in sources/"
+  ],
+  [
+   "The rear wheel is taken off and an attachment with two wheels and a tool bar is fixed in its place",
+   "NIF page, patent text"
+  ],
+  [
+   "A lever lifts and lowers the tools",
+   "patent text"
+  ],
+  [
+   "The distance between the rear wheels can be changed",
+   "NIF page, patent text"
+  ],
+  [
+   "Ploughing, sowing and weeding tools fit on the same bar",
+   "NIF page"
+  ],
+  [
+   "8 to 12 acres of light work in about 8 hours",
+   "NIF and SRISTI pages; the script says up to eight"
+  ],
+  [
+   "Patents in India and America",
+   "NIF page, US 6854404 B2"
+  ]
+ ],
+ "careful": [
+  "The big sprocket scene is general engineering: more teeth, slower and stronger. The patent has its own gear parts.",
+  "The first wheel sinking and the skipping plough are our own story steps to explain the reason.",
+  "Acres are said with the word 'chesthundata' and only for light work.",
+  "The bike in the film is a general shape, no brand mark.",
+  "Real person: name card only, no face.",
+  "A Bullet farm machine is not the same as Vinay's bike film; no scene is taken from it."
+ ],
+ "beats": [
+  [
+   "Hook",
+   "Bullet in a dry field, empty yoke, tractor price board",
+   "",
+   ""
+  ],
+  [
+   "First try",
+   "Plough tied behind, throttle, wheel spins and sinks",
+   "Plough",
+   "own story step"
+  ],
+  [
+   "Fix 1",
+   "Thin wheel out, two wide wheels in, weight shared",
+   "Two wide wheels",
+   "NIF, patent"
+  ],
+  [
+   "Problem 2",
+   "Plough skips on top of the soil",
+   "",
+   "own story step"
+  ],
+  [
+   "Fix 2",
+   "Bar and lever: pull goes deep, push comes up",
+   "Bar, lever",
+   "patent"
+  ],
+  [
+   "Problem 3",
+   "Engine beats slow down and stop; force is needed, not speed",
+   "",
+   "general"
+  ],
+  [
+   "Fix 3",
+   "Big toothed wheel, slow and strong",
+   "Big sprocket",
+   "general"
+  ],
+  [
+   "Problem 4",
+   "Wheels crush seedlings; distance is changed",
+   "Sliding wheels",
+   "NIF, patent"
+  ],
+  [
+   "More use",
+   "Same bar, three tools",
+   "Plough, seeder, weeder",
+   "NIF"
+  ],
+  [
+   "Result",
+   "Row after row, up to eight acres of light work",
+   "",
+   "NIF, SRISTI"
+  ],
+  [
+   "Limit",
+   "Not a big tractor, not for hard deep soil, skilled mechanic",
+   "",
+   "general"
+  ],
+  [
+   "Before and after",
+   "Old bike, then the small tractor",
+   "",
+   ""
+  ],
+  [
+   "Real person",
+   "Name card, two bullocks request, 1994, patents",
+   "",
+   "NIF, SRISTI"
+  ]
+ ],
+ "title_best": "బుల్లెట్ బండితో పొలం దున్నగలమా? Bullet Tractor in Telugu #shorts #telugu #bullet"
+}

@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-25",
+ "name": "make a light from a water bottle",
+ "file": "bottle_light.mp4",
+ "cover": "BOTTLE TO BULB?",
+ "frame": "0:41",
+ "title_en": "Can a Water Bottle Light a Dark Room Without Electricity?",
+ "title_te": "నీళ్ళ బాటిల్‌తో లైట్... కరెంట్ లేకుండా గది వెలుగుతుందా?",
+ "hook": "hot sun outside, dark inside; can one water bottle light the room?",
+ "desc_te": "నీళ్ళ బాటిల్‌తో చీకటి గదికి వెలుగు తేవచ్చా? కరెంట్ లేకుండా బాటిల్ బల్బు ఎలా పనిచేస్తుందో, ఎక్కడ ఆగిపోతుందో 3Dలో చూడండి.",
+ "desc_rom": "Neella bottle tho light ela vasthundi? Telugu 3D explainer.",
+ "bullets": [
+  "ఒక్క రంధ్రం గదంతా ఎందుకు వెలిగించదు",
+  "నీళ్ళు ఎండని అన్ని వైపులా ఎలా పంచుతాయి",
+  "బాటిల్ జారకుండా, వాన కారకుండా, నాచు పట్టకుండా ఏం చేస్తారు"
+ ],
+ "note": "ఇది కరెంట్ తయారు చేయదు, పగటి ఎండలో మాత్రమే వెలుగు ఇస్తుంది. 40 నుంచి 60 వాట్లు అనేది మంచి ఎండలో వచ్చే వెలుగు. పైకప్పు ఎక్కేటప్పుడు, కోసేటప్పుడు పెద్దవాళ్ళు, జాగ్రత్తతో చేయాలి.",
+ "sources": "BBC News (Alfredo Moser: Bottle light inventor), Wikipedia (Liter of Light), Futura-Sciences, The World",
+ "hashtags": "#telugu #3danimation #bottlelight",
+ "tags": "bottle light, water bottle light, solar bottle bulb, నీళ్ళ బాటిల్ లైట్, బాటిల్ బల్బు, bottle bulb telugu, moser lamp, alfredo moser, liter of light, current lekunda light, light without electricity, telugu 3d animation, telugu science, how it works telugu, next em jarugutundi",
+ "facts": [
+  [
+   "Clear 2 litre bottle filled with water, fixed half above and half below the roof; sunlight bends in the water and spreads in the room",
+   "bbc, wiki"
+  ],
+  [
+   "Two capfuls of bleach keep the water from turning green",
+   "bbc"
+  ],
+  [
+   "Hole made from below upward, sealed with polyester resin; does not leak in rain",
+   "bbc"
+  ],
+  [
+   "Light like a 40 to 60 watt bulb, depends on the sun",
+   "bbc"
+  ],
+  [
+   "Alfredo Moser, mechanic, Uberaba, Brazil, 2002, during power cuts",
+   "bbc"
+  ],
+  [
+   "Bottle lights in 140,000 homes in the Philippines",
+   "bbc"
+  ],
+  [
+   "Bottle sits in a small piece of roofing sheet",
+   "wiki, theworld"
+  ],
+  [
+   "Works in daytime only; newer kits add a small solar panel, battery and LED for the night",
+   "futura, wiki"
+  ]
+ ],
+ "careful": [
+  "It moves daylight, it does not make current. Said in the film.",
+  "The number 40 to 60 W is brightness in good sun, not power made.",
+  "The kicked pot and the slipping bottle are our own story steps.",
+  "Moser: name card only, no face, nothing about money or private life."
+ ],
+ "beats": [
+  [
+   "Hook",
+   "Bright yard, dark door, Arun holds a water bottle up",
+   "",
+   ""
+  ],
+  [
+   "Problem",
+   "Dark room without a window, he kicks a pot over",
+   "",
+   ""
+  ],
+  [
+   "Fix 1 fails: a hole",
+   "Drill in the tin roof, one small spot of light on the floor",
+   "hole",
+   ""
+  ],
+  [
+   "Reason and fix",
+   "Straight sun arrows; bottle filled and set half above, half below",
+   "bottle",
+   "1"
+  ],
+  [
+   "Hero moment",
+   "Light bends in the water and fills the room",
+   "",
+   "1"
+  ],
+  [
+   "Problem: bottle slides",
+   "Bottle slips down; a tin piece holds it",
+   "tin piece",
+   "7"
+  ],
+  [
+   "Problem: rain",
+   "Water runs in around the bottle; resin seals it",
+   "resin",
+   "3"
+  ],
+  [
+   "Problem: green water",
+   "Light fades, green water; two caps of bleach",
+   "bleach",
+   "2"
+  ],
+  [
+   "Result",
+   "Bottle beside a 40 to 60 W bulb, bill zero",
+   "",
+   "4"
+  ],
+  [
+   "Problem: night",
+   "Sun sets, bottle goes dark; small solar light added",
+   "solar light",
+   "8"
+  ],
+  [
+   "Honest limit",
+   "Makes no current, brings in daylight",
+   "",
+   "8"
+  ],
+  [
+   "Before / after",
+   "Dark room, then lit room",
+   "",
+   ""
+  ],
+  [
+   "Real person",
+   "Alfredo Moser, Brazil, 2002; 1,40,000 homes in the Philippines. Name card only",
+   "",
+   "5, 6"
+  ]
+ ]
+}

@@ -11,8 +11,8 @@ const aim = (b, from, to) => turn(b, qd.setFromUnitVectors(from.normalize(), to.
 export function leg(a, s, ankle, pole) { const th = a.bones[`Bip01_${s}_Thigh`], ca = a.bones[`Bip01_${s}_Calf`], ft = a.bones[`Bip01_${s}_Foot`], S = wp(th), K = wp(ca), F = wp(ft), l1 = S.distanceTo(K), l2 = K.distanceTo(F), d = ankle.clone().sub(S), full = l1 + l2, L = Math.min(d.length(), full * 0.997); a.stretch = Math.max(a.stretch || 0, d.length() / full); d.normalize();
   const x = (l1 * l1 - l2 * l2 + L * L) / (2 * L), h = Math.sqrt(Math.max(0, l1 * l1 - x * x)), pp = pole.clone().addScaledVector(d, -pole.dot(d)).normalize(), knee = S.clone().addScaledVector(d, x).addScaledVector(pp, h), end = S.clone().addScaledVector(d, L);
   aim(th, K.sub(S), knee.clone().sub(S)); const K2 = wp(ca); aim(ca, wp(ft).sub(K2), end.sub(K2)); }
-export function makeMan() {
-  const a = hero('Hero_Arun'); a.group.rotation.y = 0; a.pose([['m_idle_neutral_01', 0]]); a.group.updateMatrixWorld(true); rememberHands(a);
+export function makeMan(a = hero('Hero_Arun')) {
+  a.group.rotation.y = 0; a.pose([['m_idle_neutral_01', 0]]); a.group.updateMatrixWorld(true); rememberHands(a);
   const rest = {}; for (const s of ['L', 'R']) { const f = a.bones[`Bip01_${s}_Foot`], F = wp(f), T = wp(a.bones[`Bip01_${s}_Toe0`]), d = T.clone().sub(F); d.y = 0; const yaw = Math.atan2(d.x, d.z); rest[s] = { q: f.getWorldQuaternion(new THREE.Quaternion()).premultiply(new THREE.Quaternion().setFromAxisAngle(Y, -yaw)), h: F.y, ball: d.length() }; } a.rest = rest;
   a.hipH = wp(a.bones.Bip01_L_Thigh).lerp(wp(a.bones.Bip01_R_Thigh), 0.5).y;
   const foot = (s, yaw, pitch = 0) => { const f = a.bones[`Bip01_${s}_Foot`]; f.parent.getWorldQuaternion(qp); const ax = V(Math.cos(yaw), 0, -Math.sin(yaw)); f.quaternion.copy(qp.invert().multiply(new THREE.Quaternion().setFromAxisAngle(ax, pitch)).multiply(new THREE.Quaternion().setFromAxisAngle(Y, yaw)).multiply(rest[s].q)); f.updateMatrixWorld(true); };

@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-25",
+ "name": "make house current from a small canal",
+ "file": "canal_current.mp4",
+ "cover": "CANAL TO CURRENT?",
+ "frame": "1:06",
+ "title_en": "Can a Small Canal Light a House? A Farmer's Bucket Wheel Did It",
+ "title_te": "కాలువ నీళ్ళతో ఇంటికి కరెంట్! బకెట్లతో చక్రం చేసిన రైతు",
+ "hook": "a canal beside the house, no current inside; can the water light a bulb?",
+ "desc_te": "ఇంటి పక్కనే కాలువ, ఇంట్లో మాత్రం కరెంట్ లేదు. బకెట్ల చక్రంతో పారే నీళ్ళు వెలుగుగా ఎలా మారతాయో 3Dలో చూడండి.",
+ "desc_rom": "Kaaluva neellatho current ela vastundi? Bucket water wheel in Telugu 3D.",
+ "bullets": [
+  "నీళ్ళ బరువుతో చక్రం ఎలా తిరుగుతుంది",
+  "నెమ్మదిగా తిరిగే చక్రంతో డైనమో వేగంగా ఎలా తిరుగుతుంది",
+  "చెత్త అడ్డుపడితే, నీళ్ళు తగ్గితే ఏం చేయాలి"
+ ],
+ "note": "తొట్టి, ఇనుప వల మేము సులువుగా వివరించడానికి చేర్చిన భాగాలు. ఖర్చు ఆయన చెప్పిన మాట ప్రకారం. కాలువ నుంచి నీళ్ళు తీసుకోవడానికి అనుమతి కావాలి. కరెంట్ పని నేర్చుకున్న వారితోనే చేయించండి.",
+ "sources": "The Better India, OneIndia, EastMojo, The Quint (Siddappa, Gadag, water mill)",
+ "hashtags": "#telugu #waterwheel #3danimation",
+ "tags": "water wheel electricity, siddappa gadag, hydro power at home, కాలువ కరెంట్, నీటి చక్రం, bucket water wheel, farmer invention, dynamo telugu, karnataka farmer, free electricity from water, small hydro, telugu 3d animation, telugu science, how it works telugu, next em jarugutundi",
+ "facts": [
+  [
+   "Siddappa, a farmer in Gadag district, Karnataka, was refused a power connection and built a water mill himself",
+   "betterindia, oneindia, eastmojo, quint pages in sources/"
+  ],
+  [
+   "Eight wooden arms about five feet each, a plastic bucket at each end, water from the canal by pipes",
+   "same"
+  ],
+  [
+   "Buckets empty as they go up; the big wheel turns a smaller wheel joined to a dynamo",
+   "same"
+  ],
+  [
+   "A converter changes DC to AC; the output is 150 watts",
+   "same"
+  ],
+  [
+   "He says it cost about Rs 5,000",
+   "same"
+  ],
+  [
+   "The canal has water for about three months a year",
+   "same"
+  ]
+ ],
+ "careful": [
+  "The tank and the iron net are our own general engineering additions, not in the sources. Said in the description.",
+  "The 1 to 10 ratio of the wheels is our example.",
+  "YourStory describes his windmill with other numbers. Not mixed in.",
+  "The cost is his own words, and the script says so.",
+  "The power company is not named in the video.",
+  "Real person: name card only, no face."
+ ],
+ "beats": [
+  [
+   "Hook",
+   "Canal beside a dark house, Arun with a dead bulb",
+   "",
+   ""
+  ],
+  [
+   "First try",
+   "Small fan in the canal, water slips past, fan is swept away",
+   "",
+   "own test idea"
+  ],
+  [
+   "Reason",
+   "Water takes the easy way, so catch its weight",
+   "Eight arms, buckets",
+   "news pages"
+  ],
+  [
+   "It works",
+   "Bucket fills, goes down, next one comes",
+   "Pipe",
+   "news pages"
+  ],
+  [
+   "Problem 2",
+   "Full bucket cannot go up, wheel stops; bucket tips at the bottom",
+   "Tipping bucket",
+   "news pages"
+  ],
+  [
+   "Problem 3",
+   "Dynamo on the shaft, bulb stays dark, wheel too slow",
+   "Dynamo",
+   "general"
+  ],
+  [
+   "Fix 3",
+   "Belt from big wheel to small wheel, 1 turn becomes 10",
+   "Belt, small wheel",
+   "news pages (small wheel)"
+  ],
+  [
+   "Problem 4",
+   "Light goes down and up with the canal; tank keeps it even",
+   "Tank",
+   "own addition"
+  ],
+  [
+   "Problem 5",
+   "Grass and leaves block the pipe; iron net",
+   "Net",
+   "own addition"
+  ],
+  [
+   "Result",
+   "Converter, switch, the whole house is lit, 150 watts",
+   "Converter",
+   "news pages"
+  ],
+  [
+   "Limit",
+   "Works only when the canal has water",
+   "",
+   "news pages"
+  ],
+  [
+   "Before and after",
+   "One bucket, then the lit house",
+   "",
+   ""
+  ],
+  [
+   "Real person",
+   "Name card, no connection, about Rs 5,000 by his words",
+   "",
+   "news pages"
+  ]
+ ]
+}

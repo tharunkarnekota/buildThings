@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-25",
+ "name": "make a thread winding machine for Pochampally sarees",
+ "file": "saree_thread.mp4",
+ "cover": "MADE FOR HIS MOTHER",
+ "frame": "1:25",
+ "title_en": "9,000 Hand Moves for One Saree. A Son Built This Machine",
+ "title_te": "అమ్మ చేతి నొప్పి చూసి కొడుకు చేసిన మెషిన్! ఒక్క చీరకి 9,000 సార్లు",
+ "hook": "one saree needs nine thousand hand moves; what did a son build for his mother?",
+ "desc_te": "ఒక్క పోచంపల్లి చీర దారం చుట్టడానికి చెయ్యి 9,000 సార్లు ఊపాలి. ఆ పని చేసే ఆసు మెషిన్ ఎలా పనిచేస్తుందో 3Dలో చూడండి.",
+ "desc_rom": "Laxmi Asu machine ela pani chestundi? Telugu 3D explainer.",
+ "bullets": [
+  "ఆసు అంటే ఏమిటి, ఎందుకు అంత కష్టం",
+  "మెషిన్ ప్రతి మేకుకీ నాలుగు చుట్లు ఎలా లెక్కపెడుతుంది",
+  "దారం తెగితే మెషిన్ దానంతట అదే ఎలా ఆగుతుంది"
+ ],
+ "note": "ఈ మెషిన్ దారం చుట్టే పని మాత్రమే చేస్తుంది, చీర నేయదు. వీడియోలో చూపిన యంత్రం సులువుగా అర్థం కావడానికి మేము గీసిన నమూనా, అసలు మెషిన్ లోపలి భాగాలు వేరుగా ఉంటాయి.",
+ "sources": "National Innovation Foundation (Laxmi Asu Making Machine), The News Minute (Chintakindi Mallesham), The Better India",
+ "hashtags": "#telugu #pochampally #3danimation",
+ "tags": "laxmi asu machine, chintakindi mallesham, pochampally saree, ఆసు మెషిన్, చింతకింది మల్లేశం, పోచంపల్లి చీర, asu machine telugu, ikat saree making, telangana innovator, padma shri mallesham, handloom, telugu 3d animation, telugu science, how it works telugu, next em jarugutundi",
+ "facts": [
+  [
+   "Asu: before dyeing, yarn is wound by hand between one peg and a half circle of pegs, about one metre apart",
+   "nif, nif_pdf"
+  ],
+  [
+   "About 9,000 hand moves for one saree, four to five hours",
+   "nif_pdf"
+  ],
+  [
+   "Each peg gets four rounds, then the next peg",
+   "nif_pdf"
+  ],
+  [
+   "40 pegs on one side, one peg on the other",
+   "newsminute"
+  ],
+  [
+   "He split the hand work into five movements and built them one by one on a wooden frame",
+   "nif_pdf, newsminute"
+  ],
+  [
+   "The hardest movement: the thread must go round the peg and slide down beside the last thread. He saw a similar motion in another machine in February 1999",
+   "nif, betterindia"
+  ],
+  [
+   "First machine 1999 on a wooden frame; the next one stops when the thread is cut",
+   "nif"
+  ],
+  [
+   "One saree: four hours by hand, one and a half hours by machine; six sarees a day instead of two",
+   "nif, betterindia"
+  ],
+  [
+   "Named Laxmi after his mother; Padma Shri 2017",
+   "nif, newsminute"
+  ]
+ ],
+ "careful": [
+  "The wooden hand, belt and step gear are our own simple picture of the idea. The real inside parts are not described in the sources. Said in the description.",
+  "The News Minute says six hours by hand, NIF says four to five. We use NIF.",
+  "Mother and family: only that her hand hurt and the machine has her name. Debts and family quarrels are left out.",
+  "Real person: name card only, no face."
+ ],
+ "beats": [
+  [
+   "Hook",
+   "Arun winds thread by hand, counter runs to 9,000",
+   "",
+   ""
+  ],
+  [
+   "What asu is",
+   "Pochampally cloth, thread fan on the pegs, clock 4 to 5 hours",
+   "",
+   "1, 2"
+  ],
+  [
+   "By hand (funny)",
+   "To and fro, his arm gives up, thread in a tangle",
+   "",
+   ""
+  ],
+  [
+   "Fix 1: wooden hand",
+   "A wooden hand on a belt goes to and fro, motor below",
+   "wooden hand, motor",
+   "5"
+  ],
+  [
+   "Problem: one peg",
+   "All thread piles on one peg",
+   "",
+   ""
+  ],
+  [
+   "Fix 2: step gear",
+   "Four rounds, tak, one step",
+   "step gear",
+   "3"
+  ],
+  [
+   "Problem: climbing thread",
+   "Big view of one peg; a small hook lays the thread beside the last",
+   "hook",
+   "6"
+  ],
+  [
+   "Sudden trouble: thread breaks",
+   "Hand swings empty; a lever drops and stops the machine",
+   "guard lever",
+   "7"
+  ],
+  [
+   "Hero moment",
+   "Switch on, 40 pegs fill like a fan",
+   "",
+   "4"
+  ],
+  [
+   "Result",
+   "Clock 4 to 1.5 hours; two sarees become six",
+   "",
+   "8"
+  ],
+  [
+   "Honest limit",
+   "It does not weave; dyeing and loom are still hand work",
+   "",
+   "1"
+  ],
+  [
+   "Before / after",
+   "Bare frame, then the finished machine",
+   "",
+   ""
+  ],
+  [
+   "Real person",
+   "Chintakindi Mallesham, Telangana, 1999, Laxmi Asu Machine, Padma Shri. Name card only",
+   "",
+   "6, 7, 9"
+  ]
+ ]
+}

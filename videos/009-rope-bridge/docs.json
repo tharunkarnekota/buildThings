@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-25",
+ "name": "build a hanging footbridge from ropes",
+ "file": "rope_bridge.mp4",
+ "cover": "ROPES TO BRIDGE?",
+ "frame": "1:34",
+ "title_en": "How Can Ropes Hold a Bridge Over a River? One Engineer Built 100+",
+ "title_te": "తాడుతో నది మీద వంతెన కట్టగలరా? 100కి పైగా కట్టిన ఇంజనీర్ కథ",
+ "hook": "can you build a bridge over a flooded river with ropes?",
+ "desc_te": "వర్షాకాలంలో పడవ వెళ్ళదు, ఊరు మాత్రం నది అవతల. తాళ్ళతో వేలాడే వంతెన ఎలా నిలబడుతుందో 3Dలో చూడండి.",
+ "desc_rom": "Velaade vanthena ela nilabadutundi? Hanging bridge explained in Telugu 3D.",
+ "bullets": [
+  "తాడు మీద నడిస్తే ఎందుకు వంగిపోతుంది",
+  "స్తంభాలు నది వైపు పడిపోకుండా ఏది ఆపుతుంది",
+  "గాలికి వంతెన ఊగకుండా ఏం చేస్తారు"
+ ],
+ "note": "ఇది నడిచే వంతెన ఎలా పనిచేస్తుందో చెప్పే వీడియో. నిజంగా కట్టాలంటే ఇంజనీర్ లెక్కలు, అనుమతి తప్పనిసరి. సొంతంగా ప్రయత్నించకండి.",
+ "sources": "Deccan Herald, The Hindu (Girish Bharadwaj, hanging bridges), Trail Bridge manual (suspended and suspension footbridges)",
+ "hashtags": "#telugu #bridge #3danimation",
+ "tags": "hanging bridge, suspension bridge telugu, girish bharadwaj, bridge man of india, వేలాడే వంతెన, తాడు వంతెన, గిరీష్ భరద్వాజ్, how suspension bridge works, footbridge village, karnataka engineer, padma shri, telugu 3d animation, telugu science, how it works telugu, next em jarugutundi",
+ "facts": [
+  [
+   "Girish Bharadwaj, mechanical engineer from Sullia, Karnataka; first footbridge in 1989 with the villagers (Aramburu, Payaswini river)",
+   "news pages in sources/"
+  ],
+  [
+   "129 bridges by 2017, more than 150 in the obituary; the script says over 100",
+   "news pages in sources/"
+  ],
+  [
+   "Bridges in Karnataka, Kerala, Telangana, Andhra Pradesh and Odisha",
+   "news pages in sources/"
+  ],
+  [
+   "Known as Bridge Man of India; Padma Shri 2017; died 7 July 2026, so the script speaks in the respectful past",
+   "news pages in sources/"
+  ],
+  [
+   "The walkway hangs from main cables on suspenders; towers on both banks; cables go behind to anchor blocks",
+   "manual.txt"
+  ],
+  [
+   "Side wind cables are used on long spans and in very windy places",
+   "manual.txt"
+  ],
+  [
+   "Planks and ropes of his bridges were replaced after some years",
+   "news pages in sources/"
+  ]
+ ],
+ "careful": [
+  "The bridge in the film is a small picture model (about 10 m) so that all parts fit on the screen. Real ones are many times longer.",
+  "Sources differ on the length (87 m or 97 m) and the cost of the first bridge. Not used.",
+  "Side wind cables are general engineering, not said to be on every bridge of his.",
+  "Safety: the script says an engineer's calculation is needed, and the description says do not try it yourself.",
+  "Real person: name card only, no face."
+ ],
+ "beats": [
+  [
+   "Hook",
+   "Arun with a coil of rope, flood below, village on the other side",
+   "",
+   ""
+  ],
+  [
+   "Problem",
+   "Rain, a tugging boat, school, hospital and market across",
+   "",
+   "own story"
+  ],
+  [
+   "First try",
+   "Planks on a rope sag, feet go under water",
+   "Rope and planks",
+   "manual"
+  ],
+  [
+   "Reason",
+   "A loaded rope must bend, so hang the path under it",
+   "",
+   "manual"
+  ],
+  [
+   "Towers",
+   "Tall posts on both banks, steel ropes over them",
+   "Towers, main cables",
+   "manual"
+  ],
+  [
+   "Path",
+   "Rods long at the ends, short in the middle, path is level",
+   "Hangers, planks",
+   "manual"
+  ],
+  [
+   "Problem 2",
+   "Load comes, towers lean towards the river",
+   "",
+   "manual"
+  ],
+  [
+   "Fix 2",
+   "Ropes go behind to buried concrete blocks, equal pull",
+   "Anchor blocks",
+   "manual"
+  ],
+  [
+   "Problem 3",
+   "Wind swings the bridge; side ropes and net",
+   "Wind ropes, net",
+   "manual"
+  ],
+  [
+   "Result",
+   "Arun walks to the other bank over the flood",
+   "",
+   ""
+  ],
+  [
+   "Limits",
+   "No buses, planks and ropes change, engineer's calculation",
+   "",
+   "news, manual"
+  ],
+  [
+   "Before and after",
+   "Coil of rope, then the full bridge",
+   "",
+   ""
+  ],
+  [
+   "Real person",
+   "Name card, 1989, 100+ bridges, Bridge Man of India",
+   "",
+   "news"
+  ]
+ ]
+}

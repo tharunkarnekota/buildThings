@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-25",
+ "name": "build an ice mountain from a water pipe",
+ "file": "ice_mountain.mp4",
+ "cover": "ICE FROM A PIPE?",
+ "frame": "0:01",
+ "title_en": "Can One Water Pipe Build an Ice Mountain? No Pump, No Power",
+ "title_te": "ఒక్క నీళ్ళ పైపుతో మంచు కొండ... పంపు, కరెంట్ లేకుండా కట్టగలరా?",
+ "hook": "one water pipe, no pump, no current; can it build a mountain of ice?",
+ "desc_te": "ఒక్క నీళ్ళ పైపుతో మంచు కొండ కట్టవచ్చా? లడాఖ్‌లో చలికాలం నీటిని వేసవికి ఎలా దాచుకుంటారో 3Dలో చూడండి.",
+ "desc_rom": "Ice stupa ela kadatharu? Telugu 3D explainer.",
+ "bullets": [
+  "పంపు లేకుండా నీరు పైకి ఎలా ఎగురుతుంది",
+  "పరిచిన మంచు కంటే కోన్ ఎందుకు నెమ్మదిగా కరుగుతుంది",
+  "పైపు లోపల మంచు కట్టకుండా ఏం చేస్తారు"
+ ],
+ "note": "ఇది ప్రతి ఊరిలో పనిచేయదు. గడ్డకట్టే చలి, ఎత్తులో వాగు, రెండూ ఉండాలి. ఆరు మీటర్లు, లక్షన్నర లీటర్లు అనేది 2013లో కట్టిన మొదటి నమూనా లెక్క.",
+ "sources": "Wikipedia (Ice stupa), National Geographic (2017, 2020), TED Ideas, Mongabay India",
+ "hashtags": "#telugu #3danimation #icestupa",
+ "tags": "ice stupa, ice mountain, మంచు కొండ, ఐస్ స్తూప, sonam wangchuk, ladakh ice stupa, artificial glacier, ice stupa telugu, water without pump, ladakh water, manchu konda, telugu 3d animation, telugu science, how it works telugu, next em jarugutundi",
+ "facts": [
+  [
+   "Winter stream water is stored as a cone of ice and melts in spring, when fields need water",
+   "wiki, natgeo"
+  ],
+  [
+   "A cone has less surface in the sun than flat ice of the same volume, so it melts slower",
+   "wiki, ted"
+  ],
+  [
+   "Pipe starts higher up the stream; water rises near to its starting height, no pump or power",
+   "ted, wiki"
+  ],
+  [
+   "Fine spray through small holes freezes in the cold air as it falls",
+   "ted, natgeo"
+  ],
+  [
+   "Opened on freezing nights",
+   "natgeo"
+  ],
+  [
+   "Pipe is buried; water left inside freezes and blocks it; valves empty the pipe",
+   "ted, mongabay"
+  ],
+  [
+   "First model October 2013: about 6 m high, 150,000 litres, lasted until 18 May 2014",
+   "wiki"
+  ],
+  [
+   "Sonam Wangchuk, engineer, saw ice left under a bridge in May",
+   "wiki, ted"
+  ],
+  [
+   "Needs freezing cold and a stream higher up",
+   "ted, mongabay"
+  ]
+ ],
+ "careful": [
+  "The Mongabay page was read only as a search extract.",
+  "Later ice stupas are far bigger. We use only the first model's numbers.",
+  "The water rises to nearly the same height, not above it. Said in the film.",
+  "Sonam Wangchuk: name card only, no face, nothing about politics."
+ ],
+ "beats": [
+  [
+   "Hook",
+   "Ice mountain with spray on top, Arun in front, no pump, no plug",
+   "",
+   ""
+  ],
+  [
+   "Problem",
+   "Winter stream runs away; dry stream at sowing time",
+   "",
+   "1"
+  ],
+  [
+   "Fix 1 fails: flat ice",
+   "Water spread and frozen, sun melts it all",
+   "",
+   ""
+  ],
+  [
+   "Reason",
+   "Sun arrows on flat ice and on a cone",
+   "",
+   "2"
+  ],
+  [
+   "Fix: no pump",
+   "Pipe end up in the stream, water rises on the other side",
+   "pipe",
+   "3"
+  ],
+  [
+   "Problem: thick stream",
+   "Fountain falls and runs away",
+   "",
+   ""
+  ],
+  [
+   "Hero step",
+   "Cap with small holes, spray turns to ice",
+   "cap",
+   "4"
+  ],
+  [
+   "Problem: sun",
+   "Opened only on freezing nights",
+   "",
+   "5"
+  ],
+  [
+   "Sudden trouble",
+   "Pipe frozen inside; buried pipe and valve",
+   "buried pipe, valve",
+   "6"
+  ],
+  [
+   "Hero moment",
+   "Ice grows night after night to 6 m, 1.5 lakh litres",
+   "ice cone",
+   "7"
+  ],
+  [
+   "Result",
+   "Drips to the canal, plants stand up green",
+   "",
+   "1"
+  ],
+  [
+   "Honest limit",
+   "Needs freezing cold and a high stream",
+   "",
+   "9"
+  ],
+  [
+   "Before / after",
+   "Bare pipe, then the ice mountain",
+   "",
+   ""
+  ],
+  [
+   "Real person",
+   "Sonam Wangchuk, Ladakh, 2013, Ice Stupa. Name card only",
+   "",
+   "7, 8"
+  ]
+ ]
+}

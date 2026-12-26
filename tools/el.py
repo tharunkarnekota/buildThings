@@ -15,3 +15,8 @@ def call(path, body=None, timeout=50):
             return x.status, x.read()
     except urllib.error.HTTPError as e:
         return e.code, e.read()
+def voice():
+    """(voice id, request settings) for the VOICE environment variable: maddy (default) or george."""
+    import os
+    if os.environ.get('VOICE', 'maddy') == 'george': return 'JBFqnCBsd6RMkjVDRZzb', {'model_id': 'eleven_v4', 'language_code': 'te', 'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75, 'style': 0.0, 'use_speaker_boost': True}}
+    return 'byBvnAtc0165IHbm4c7a', {'model_id': 'eleven_v4'}
